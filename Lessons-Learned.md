@@ -74,3 +74,34 @@ Things that broke during the build (and a few traps the guides warn about), what
 ## 8. "Masked in logs" needs to be proven, not assumed
 
 Spacelift documents `::add-mask` for redacting values, but not whether the mask command line itself is hidden. So the first tracked run comes with a check: search the log for the Doppler token prefix and confirm it never appears. Trust, then verify, then write down that you verified.
+
+## 9. A rebuilt account: nothing you assumed is still true
+
+The DigitalOcean account was rebuilt and everything was redeployed. Four things that worked the first time did not, and each one was only visible on the real API.
+
+**Token scopes are proven by a run, not by a table.** The first plan failed with `403 You are not authorized to perform this operation` while reading SSH keys. The documented scope list said `ssh_key: read`, but the new token had been made without it, and DigitalOcean tokens cannot be edited after creation, only replaced. Read the error, not the symptom: it said 403 (a scope), not "key not found".
+
+**The cheap droplet size is not offered everywhere.** `422 Size is not available in this region`. The plain `s-1vcpu-1gb` ($6) was missing from nyc3 on the new account. Ask the API before you design around a size: `GET /v2/sizes` lists the regions each size is offered in, and `GET /v2/regions` lists the sizes each region offers. On this account the newer US sites (Atlanta, Richmond, Kansas City, Memphis) started at about $18 for 1 GB, so the answer was Toronto at $6, not a closer region.
+
+**A default VPC cannot be deleted, and VPC ranges cannot overlap anywhere in the account.** Changing the region replaces the VPC, which fails with `403 Can not delete default VPCs` because the first VPC in a region becomes its default. The plan had shown `default = true`; that field is the warning. The fix was `tofu state rm` for that VPC (forget it, do not delete it) and a new range, because creating the Toronto VPC at the same range failed with `422 This range/size overlaps with another VPC network in your account`, even across regions. The orphaned VPC is empty and free.
+
+**A stack dependency starts its own run.** When foundation finished, Spacelift started a run on the access stack by itself. Triggering another one by hand queued a duplicate behind it. Check the stack's runs before you trigger.
+
+**Lesson.** On a new account, plan for the first apply to find the account's real limits, and make each failure cheap: keep stages small, have nothing billing until the last stage.
+
+## 10. A red check from a run that could never pass
+
+**Symptom.** A pull request that changed only the wiki and the README got a red `spacelift/cah-10-access` check. Every GitHub Actions job was green, including the `CI green` gate that branch protection requires, so the pull request could still merge. It just looked broken.
+
+**What was going on.** Spacelift started a proposed run for the pull request and posted its result back to GitHub. In this repository a proposed run gets no credentials by design (the secrets hook skips it), so its plan fails at the provider every time. The run was not testing anything; it could only fail. Earlier pull requests had no such check, so something on the Spacelift side changed which pull requests it proposed runs for. That part was not visible from the repository.
+
+**Fix.** A Spacelift push policy, `.spacelift/policies/push.rego`, that never proposes a run and starts a tracked run only when a merge to `main` changes the stack, a shared module, the secrets hook or the Spacelift configuration. Pull requests are covered by `tofu test` with mocked providers in GitHub Actions, which needs no credential. The policy has its own tests, and the job that runs them went into git-your-ship-together's `tofu-ci.yml` rather than into this repository, alongside the `tofu test` loop this repository used to carry by hand. Spacelift reads policies from its own store, not from the repository, so the policy takes effect only once it is created there (runbook section 9).
+
+**Then a second surprise.** The Policies menu was not where the guide said, and Spacelift's documentation explained why: push policies are a paid feature. On the free plan, the control that is left is each stack's project root and project globs, which Spacelift's built-in behaviour already uses to decide what a change touches. Narrowing those stops docs-only pull requests from reaching a stack; it cannot stop a pull request that changes a stack from getting a proposed run.
+
+**Lessons.**
+
+- A check that can only fail is worse than no check. People learn to ignore red, and the next red that matters gets ignored too. If a check cannot pass by design, stop it from running rather than explaining it every time.
+- Check that a feature exists on your plan before building on it. This is lesson 7 again, about OIDC, learned a second time.
+- Prove the mitigation, not just the policy. The tests include a docs-only pull request (must start nothing) and a merge that arrives with its pull request attached (must still deploy), because getting the second one wrong would have silently stopped every deployment.
+- When a fix is a job every similar repository would need, put it in the shared library first. A copy in one repository is a copy that drifts.

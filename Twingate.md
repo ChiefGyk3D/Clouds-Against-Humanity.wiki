@@ -1,5 +1,7 @@
 # Twingate
 
+> Before this page: [Networking basics](Networking-Basics-for-This-Project) explains why an outbound-only connector can still be reached, and [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics) explains groups, identity providers and per-resource access.
+
 Twingate is the only way to reach a droplet in this project. This page covers the moving parts, how they are wired up in `stacks/10-access`, and why each choice was made. For the "why not a VPN" argument itself, see [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN).
 
 ## The four pieces
@@ -18,17 +20,17 @@ Source: [How Twingate works](https://www.twingate.com/docs/how-twingate-works).
 ```mermaid
 flowchart TB
     subgraph tg["Twingate (managed as code)"]
-        site["Remote network (site)<br/>access-nyc3"]:::ctrl
-        grp["Group<br/>cah-nyc3-admins"]:::ctrl
-        ra["Resource<br/>cah-nyc3-connector-a-ssh<br/>connector a private IP, TCP 22 only"]:::ctrl
-        rb["Resource<br/>cah-nyc3-connector-b-ssh<br/>connector b private IP, TCP 22 only"]:::ctrl
+        site["Remote network (site)<br/>access-tor1"]:::ctrl
+        grp["Group<br/>cah-tor1-admins"]:::ctrl
+        ra["Resource<br/>cah-tor1-connector-a-ssh<br/>connector a private IP, TCP 22 only"]:::ctrl
+        rb["Resource<br/>cah-tor1-connector-b-ssh<br/>connector b private IP, TCP 22 only"]:::ctrl
         tka["Connector + tokens a"]:::secret
         tkb["Connector + tokens b"]:::secret
     end
     subgraph doside["DigitalOcean"]
-        da["droplet access-nyc3-connector-a<br/>reboots 04:00 ET, updates Sun 04:30"]:::cloud
-        db["droplet access-nyc3-connector-b<br/>reboots 05:00 ET, updates Sun 05:30"]:::cloud
-        fw["connector firewall<br/>tag cah-connector-nyc3"]:::cloud
+        da["droplet access-tor1-connector-a<br/>reboots 04:00 ET, updates Sun 04:30"]:::cloud
+        db["droplet access-tor1-connector-b<br/>reboots 05:00 ET, updates Sun 05:30"]:::cloud
+        fw["connector firewall<br/>tag cah-connector-tor1"]:::cloud
     end
     site --- tka --> da
     site --- tkb --> db
@@ -59,7 +61,7 @@ So there is never a moment where both are restarting.
 
 ### One resource per host and port, never "the whole VPC"
 
-It would be one line to create a resource for `10.77.0.0/24` with all ports open. That would rebuild a VPN with extra steps. Each resource here is a single private address with `tcp` restricted to port 22, UDP denied and ICMP off. When stage 3 adds workloads, each gets its own narrow resource.
+It would be one line to create a resource for `10.78.0.0/24` with all ports open. That would rebuild a VPN with extra steps. Each resource here is a single private address with `tcp` restricted to port 22, UDP denied and ICMP off. When stage 3 adds workloads, each gets its own narrow resource.
 
 ### Access is a group, and the group is code
 
@@ -100,6 +102,6 @@ Replace `module.connector_a.twingate_connector_tokens.this` (or `_b`) through a 
 
 ## Verify it yourself
 
-1. Both connectors show online in the Twingate admin console under `access-nyc3`.
+1. Both connectors show online in the Twingate admin console under `access-tor1`.
 2. From the Twingate client: `ssh cah-admin@<private IP>` works for each connector.
 3. From anywhere outside Twingate: `nmap -Pn -p 22,80,443 <public IP>` reports every port filtered. Scanning your own droplet is fine; scanning other people's is not.

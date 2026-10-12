@@ -1,5 +1,7 @@
 # Architecture overview
 
+> New to cloud, networking or infrastructure as code? Read [Start here if you are new](Start-Here-If-You-Are-New) first; this page assumes the vocabulary those pages teach.
+
 There are two planes here, and keeping them separate in your head makes everything else easier.
 
 - **The data plane** is how a person (or later, a service) reaches a host. It runs through Twingate.
@@ -30,9 +32,9 @@ flowchart TB
     subgraph dataplane["Data plane: reaching a host"]
         tgc["Twingate controller<br/>auth + signed ACLs"]:::ctrl
         relay["Twingate relays<br/>(fallback path only)"]:::ctrl
-        subgraph vpc["DigitalOcean VPC 10.77.0.0/24 (nyc3)"]
-            ca["access-nyc3-connector-a"]:::cloud
-            cb["access-nyc3-connector-b"]:::cloud
+        subgraph vpc["DigitalOcean VPC 10.78.0.0/24 (tor1)"]
+            ca["access-tor1-connector-a"]:::cloud
+            cb["access-tor1-connector-b"]:::cloud
         end
     end
 
@@ -40,7 +42,7 @@ flowchart TB
 
     dev -- "push branch, open PR" --> gh
     gh -- "every PR and push" --> ci
-    gh -- "PR: proposed run, no secrets<br/>main: tracked run" --> sl
+    gh -- "PR: no run (push policy)<br/>main: tracked run if the<br/>change touches that stack" --> sl
     sl -- "read-only service token" --> dp
     dp -- "named secrets, masked" --> sl
     sl -- "plan, then apply after<br/>a human confirms" --> doapi
@@ -82,7 +84,7 @@ Color key: green is you, purple is a hosted control service, blue is DigitalOcea
 ```mermaid
 flowchart LR
     pr["Pull request"]:::you --> ci["CI green?<br/>tests, cost gate, scanners"]:::ctrl
-    pr --> prop["Spacelift proposed run<br/>no credentials"]:::ctrl
+    pr --> prop["Spacelift: no run<br/>(push policy never proposes)"]:::ctrl
     ci -- "yes" --> merge["Merge to main"]:::you
     merge --> tracked["Spacelift tracked run"]:::ctrl
     tracked --> hook["Hook fetches secrets<br/>from Doppler"]:::secret
@@ -111,8 +113,8 @@ sequenceDiagram
     participant A as connector a
     participant B as connector b (target)
     C->>K: Sign in through the identity provider
-    K-->>C: Signed ACL: cah-nyc3-admins may reach connector-b-ssh, TCP 22
-    Note over C: ssh cah-admin@10.77.0.x<br/>client intercepts, address is in the ACL
+    K-->>C: Signed ACL: cah-tor1-admins may reach connector-b-ssh, TCP 22
+    Note over C: ssh cah-admin@10.78.0.x<br/>client intercepts, address is in the ACL
     C->>A: Certificate-pinned TLS tunnel (peer-to-peer, or through R)
     A->>A: Verify client signature and ACL claim
     A->>B: TCP 22 inside the VPC (tag-scoped firewall rule)
@@ -143,7 +145,7 @@ Full detail on [Doppler and secrets](Doppler-and-Secrets).
 
 ## Naming
 
-Everything follows `<layer>-<region>-<role>`, for example `access-nyc3-connector-a` or `foundation-nyc3-baseline`. Region is a variable everywhere, so a second region is the same modules instantiated again with a different slug, not a copy-paste of the code.
+Everything follows `<layer>-<region>-<role>`, for example `access-tor1-connector-a` or `foundation-tor1-baseline`. Region is a variable everywhere, so a second region is the same modules instantiated again with a different slug, not a copy-paste of the code.
 
 ## Repository layout
 

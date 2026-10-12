@@ -1,5 +1,7 @@
 # OpenTofu, stacks and modules
 
+> Never used Terraform or OpenTofu? [What is infrastructure as code](What-Is-Infrastructure-as-Code) explains providers, resources, plan, apply and state from zero, and shows how to run this repo's tests with no cloud account.
+
 Every resource in this project is declared in OpenTofu and nothing is clicked together in a console (the account hardening checklist in stage 0 is the one deliberate exception, because it has to happen before any automation has credentials).
 
 ## Why OpenTofu and not Terraform
@@ -7,6 +9,8 @@ Every resource in this project is declared in OpenTofu and nothing is clicked to
 OpenTofu is the open-source fork of Terraform, maintained under the Linux Foundation and licensed MPL 2.0. HashiCorp moved Terraform to the Business Source License in 2023. For a public teaching repo that people are invited to copy, the tool should stay under an open license that will not change under them. The language is the same, the providers are the same, and everything you learn here transfers to Terraform.
 
 CI pins OpenTofu `1.12.6`; anything `1.8` or newer runs the tests locally.
+
+For a line-by-line explanation of every variable, resource and output, read the [Terraform reference](Terraform-Reference).
 
 ## Modules versus stacks
 
