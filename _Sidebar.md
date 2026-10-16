@@ -1,35 +1,39 @@
 **[Home](Home)**
 
-**Start from zero**
+**Pick a path**
 - [Start here if you are new](Start-Here-If-You-Are-New)
+- [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
+- [Labs: break it on purpose](Labs-Break-It-on-Purpose)
+
+**Start from zero**
 - [1. What is the cloud](What-Is-the-Cloud)
 - [2. Networking basics](Networking-Basics-for-This-Project)
 - [3. Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
 - [4. Infrastructure as code](What-Is-Infrastructure-as-Code)
 - [5. Git and pull requests](Git-GitHub-and-Pull-Requests)
-- [6. Containers and Docker](Containers-and-Docker-Basics)
+- [6. Containers and Docker (optional, for stage 3)](Containers-and-Docker-Basics)
 - [7. How money works](How-Money-Works-in-the-Cloud)
 - [8. Enterprise habits](Enterprise-Engineering-Habits)
-- [9. Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
+- [Capstone: fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
 
-**Start here (if the words above are familiar)**
+**How it works (engineers start here)**
 - [Architecture overview](Architecture-Overview)
-- [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
-
-**Components**
+- [Threat model](Threat-Model)
 - [Twingate](Twingate)
-- [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
-- [Droplet hardening](Droplet-Hardening)
-- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
-- [Terraform reference](Terraform-Reference)
 - [Spacelift](Spacelift)
 - [Doppler and secrets](Doppler-and-Secrets)
 - [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
+- [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
+- [Droplet hardening](Droplet-Hardening)
 
-**Big picture**
+**The argument and the wider world**
+- [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
 - [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
-- [Threat model](Threat-Model)
+
+**Reference**
+- [Terraform reference](Terraform-Reference)
 - [Lessons learned](Lessons-Learned)
 - [Roadmap](Roadmap)
 - [Glossary](Glossary)
