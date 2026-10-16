@@ -27,6 +27,8 @@
 - [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
 
 **Big picture**
+- [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
+- [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
 - [Threat model](Threat-Model)
 - [Lessons learned](Lessons-Learned)
 - [Roadmap](Roadmap)
