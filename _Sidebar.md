@@ -32,6 +32,12 @@
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
 - [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
 
+**Other clouds (unverified drafts)**
+- [Why the clouds differ](Why-the-Clouds-Differ)
+- [AWS: account preparation](Provider-AWS-Account-Preparation)
+- [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces)
+- [AWS: where the money goes](Provider-AWS-Cost-Lesson)
+
 **Reference**
 - [Terraform reference](Terraform-Reference)
 - [Lessons learned](Lessons-Learned)
