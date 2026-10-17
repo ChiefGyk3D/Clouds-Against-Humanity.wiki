@@ -20,6 +20,7 @@
 - [Architecture overview](Architecture-Overview)
 - [Threat model](Threat-Model)
 - [Threat model exercise: build your own](Threat-Model-Exercise)
+- [Threat Dragon exercise: trust boundaries](Threat-Dragon-Exercise)
 - [Trace one change end to end](Trace-One-Change-End-to-End)
 - [Twingate](Twingate)
 - [Spacelift](Spacelift)
