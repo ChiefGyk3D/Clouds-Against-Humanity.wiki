@@ -67,7 +67,7 @@ Read these in this order. Each page ends with a **Next** line that names the fol
 | 20 | [Lessons learned](Lessons-Learned) | What broke and why |
 | 21 | [Roadmap](Roadmap) | Stages 0 through 4, the public edge (DMZ) and what is deliberately not planned |
 
-Then pick a track on [Reading order](Reading-Order): [build it yourself](Reading-Order#build-it-yourself) (fork, labs, build, settings), [understand the design](Reading-Order#understand-the-design) ([Terraform reference](Terraform-Reference), [trace one change](Trace-One-Change-End-to-End)), [security and threat modelling](Reading-Order#security-and-threat-modelling), [detection and monitoring](Reading-Order#detection-and-monitoring), or [other clouds](Reading-Order#other-clouds-unverified-drafts) (unverified drafts). For lookups: [Glossary](Glossary), [Troubleshooting index](Troubleshooting-Index), [Settings reference](Settings-Reference).
+Then pick a track on [Reading order](Reading-Order): [build it yourself](Reading-Order#build-it-yourself) (fork, labs, build, settings), [understand the design](Reading-Order#understand-the-design) ([Terraform reference](Terraform-Reference), [trace one change](Trace-One-Change-End-to-End)), [security and threat modelling](Reading-Order#security-and-threat-modelling), [detection and monitoring](Reading-Order#detection-and-monitoring), or [other clouds](Reading-Order#other-clouds-unverified-drafts) (unverified drafts). For lookups: [Glossary](Glossary), [Troubleshooting index](Troubleshooting-Index), [Settings reference](Settings-Reference). How the work itself is organised (board, sprints, sizes, definition of done) is on [How this project is planned](How-This-Project-Is-Planned).
 
 ## The short version
 

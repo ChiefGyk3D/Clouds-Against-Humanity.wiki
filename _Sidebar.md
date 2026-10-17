@@ -107,6 +107,7 @@ The [Threat model](Threat-Model) is core step 19.
 - [Troubleshooting index](Troubleshooting-Index)
 - [Settings reference](Settings-Reference)
 - [Terraform reference](Terraform-Reference)
+- [How this project is planned](How-This-Project-Is-Planned)
 - [Screenshots policy](Screenshots-Policy)
 - [Stage 0 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md)
 - [Stage 1 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/01-access.md)
