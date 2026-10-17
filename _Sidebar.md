@@ -19,6 +19,8 @@
 **How it works (engineers start here)**
 - [Architecture overview](Architecture-Overview)
 - [Threat model](Threat-Model)
+- [Threat model exercise: build your own](Threat-Model-Exercise)
+- [Trace one change end to end](Trace-One-Change-End-to-End)
 - [Twingate](Twingate)
 - [Spacelift](Spacelift)
 - [Doppler and secrets](Doppler-and-Secrets)
