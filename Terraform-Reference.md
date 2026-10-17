@@ -381,3 +381,5 @@ When Spacelift shows a plan, check these against this page:
 - [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) and [Twingate](Twingate): the services behind the resources.
 - [Doppler and secrets](Doppler-and-Secrets): where each environment variable comes from.
 - [Spacelift](Spacelift): how stacks, dependencies and the hook run these.
+
+Next: [Spacelift](Spacelift) if you have not read it, then [Trace one change end to end](Trace-One-Change-End-to-End). Back to the [Reading order](Reading-Order).

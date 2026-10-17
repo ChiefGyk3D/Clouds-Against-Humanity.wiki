@@ -149,4 +149,4 @@ Do this before you need the table.
 
 If your prediction named the wrong rule or the wrong total, write one sentence on what you assumed. The [labs](Labs-Break-It-on-Purpose) do the same for the firewall, the VPC range, the push policy and the secrets hook.
 
-Back to [Lessons learned](Lessons-Learned) or the [Glossary](Glossary).
+Back to [Lessons learned](Lessons-Learned), the [Glossary](Glossary) or the [Reading order](Reading-Order).

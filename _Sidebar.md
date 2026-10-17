@@ -1,41 +1,74 @@
-**[Home](Home)**
+**[Home](Home)** | **[Reading order](Reading-Order)**
 
-**Pick a path**
-- [Start here if you are new](Start-Here-If-You-Are-New)
-- [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
+<details open>
+<summary><b>Core path: read in this order</b></summary>
+
+1. [Start here if you are new](Start-Here-If-You-Are-New)
+2. [What is the cloud](What-Is-the-Cloud)
+3. [Networking basics](Networking-Basics-for-This-Project)
+4. [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+5. [Infrastructure as code](What-Is-Infrastructure-as-Code)
+6. [Git and pull requests](Git-GitHub-and-Pull-Requests)
+7. [Containers and Docker (optional)](Containers-and-Docker-Basics)
+8. [How money works](How-Money-Works-in-the-Cloud)
+9. [Enterprise habits](Enterprise-Engineering-Habits)
+10. [Architecture overview](Architecture-Overview)
+11. [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+12. [Twingate](Twingate)
+13. [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
+14. [Droplet hardening](Droplet-Hardening)
+15. [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
+16. [Spacelift](Spacelift)
+17. [Doppler and secrets](Doppler-and-Secrets)
+18. [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+19. [Threat model](Threat-Model)
+20. [Lessons learned](Lessons-Learned)
+21. [Roadmap](Roadmap)
+
+</details>
+
+<details>
+<summary><b>Track: build it yourself</b></summary>
+
+- [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
 - [Labs: break it on purpose](Labs-Break-It-on-Purpose)
+- [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
+- [Settings reference](Settings-Reference)
 
-**Start from zero**
-- [1. What is the cloud](What-Is-the-Cloud)
-- [2. Networking basics](Networking-Basics-for-This-Project)
-- [3. Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
-- [4. Infrastructure as code](What-Is-Infrastructure-as-Code)
-- [5. Git and pull requests](Git-GitHub-and-Pull-Requests)
-- [6. Containers and Docker (optional, for stage 3)](Containers-and-Docker-Basics)
-- [7. How money works](How-Money-Works-in-the-Cloud)
-- [8. Enterprise habits](Enterprise-Engineering-Habits)
-- [Capstone: fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
+</details>
 
-**How it works (engineers start here)**
-- [Architecture overview](Architecture-Overview)
-- [Threat model](Threat-Model)
-- [Threat model exercise: build your own](Threat-Model-Exercise)
-- [Threat Dragon exercise: trust boundaries](Threat-Dragon-Exercise)
+<details>
+<summary><b>Track: understand the design</b></summary>
+
+- [Terraform reference](Terraform-Reference)
 - [Trace one change end to end](Trace-One-Change-End-to-End)
-- [Twingate](Twingate)
-- [Spacelift](Spacelift)
-- [Doppler and secrets](Doppler-and-Secrets)
-- [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
-- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
-- [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
-- [Droplet hardening](Droplet-Hardening)
 
-**The argument and the wider world**
-- [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+The rest of this track is on the core path; see [Reading order](Reading-Order#understand-the-design).
+
+</details>
+
+<details>
+<summary><b>Track: security and threat modelling</b></summary>
+
+- [Threat model exercise](Threat-Model-Exercise)
+- [Threat Dragon exercise](Threat-Dragon-Exercise)
+- [Troubleshooting index](Troubleshooting-Index)
+
+The [Threat model](Threat-Model) is core step 19.
+
+</details>
+
+<details>
+<summary><b>Track: detection and monitoring</b></summary>
+
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
 - [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
 
-**Other clouds (unverified drafts)**
+</details>
+
+<details>
+<summary><b>Track: other clouds (unverified drafts)</b></summary>
+
 - [Why the clouds differ](Why-the-Clouds-Differ)
 - [AWS: account preparation](Provider-AWS-Account-Preparation)
 - [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces)
@@ -47,16 +80,18 @@
 - [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces)
 - [GCP: where the money goes](Provider-GCP-Cost-Lesson)
 
-**Reference**
-- [Terraform reference](Terraform-Reference)
-- [Settings reference](Settings-Reference)
-- [Lessons learned](Lessons-Learned)
-- [Troubleshooting index](Troubleshooting-Index)
-- [Roadmap](Roadmap)
-- [Glossary](Glossary)
+</details>
 
-**Operator guides (in the repo)**
-- [Stage 0](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md)
-- [Stage 1](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/01-access.md)
+<details>
+<summary><b>Reference and operator guides</b></summary>
+
+- [Glossary](Glossary)
+- [Troubleshooting index](Troubleshooting-Index)
+- [Settings reference](Settings-Reference)
+- [Terraform reference](Terraform-Reference)
+- [Stage 0 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md)
+- [Stage 1 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/01-access.md)
 - [Secrets runbook](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md)
 - [Cost](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/cost.md)
+
+</details>
