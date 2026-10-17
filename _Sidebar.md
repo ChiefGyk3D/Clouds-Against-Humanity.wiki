@@ -49,6 +49,7 @@
 
 **Reference**
 - [Terraform reference](Terraform-Reference)
+- [Settings reference](Settings-Reference)
 - [Lessons learned](Lessons-Learned)
 - [Troubleshooting index](Troubleshooting-Index)
 - [Roadmap](Roadmap)

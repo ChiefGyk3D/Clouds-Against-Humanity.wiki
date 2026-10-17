@@ -54,6 +54,7 @@ After those, come back here and follow the reading order below.
 | 5 | [Droplet hardening](Droplet-Hardening) | What cloud-init does to a connector before anyone logs in |
 | 6 | [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) | Why OpenTofu, and why the code is split into layered stacks |
 | 6b | [Terraform reference](Terraform-Reference) | Every variable, resource and output in the code, explained line by line |
+| 6c | [Settings reference](Settings-Reference) | Every tunable setting, where it lives (variable, tfvars, Doppler, cost.json) and what it accepts; generated from one manifest |
 | 7 | [Spacelift](Spacelift) | How a change gets from a pull request to real infrastructure |
 | 8 | [Doppler and secrets](Doppler-and-Secrets) | Where every secret lives and how it reaches a run |
 | 9 | [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) | What runs on every pull request and why the bill cannot surprise anyone |
