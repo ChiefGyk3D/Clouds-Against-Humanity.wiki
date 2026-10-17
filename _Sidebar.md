@@ -40,6 +40,9 @@
 - [AWS: account preparation](Provider-AWS-Account-Preparation)
 - [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces)
 - [AWS: where the money goes](Provider-AWS-Cost-Lesson)
+- [GCP: account preparation](Provider-GCP-Account-Preparation)
+- [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces)
+- [GCP: where the money goes](Provider-GCP-Cost-Lesson)
 
 **Reference**
 - [Terraform reference](Terraform-Reference)
