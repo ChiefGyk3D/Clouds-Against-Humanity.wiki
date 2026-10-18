@@ -41,6 +41,7 @@
 <details>
 <summary><b>Track: understand the design</b></summary>
 
+- [Why I picked these tools](Why-I-Picked-These-Tools)
 - [Terraform reference](Terraform-Reference)
 - [Trace one change end to end](Trace-One-Change-End-to-End)
 
