@@ -73,6 +73,7 @@ The [Threat model](Threat-Model) is core step 19.
 - [Build your own mini SOC (unverified draft)](Build-Your-Own-Mini-SOC)
 - [Stage 2 home-side runbook (unverified draft)](Stage-2-Home-Side-Runbook)
 - [Grafana dashboards (unverified draft)](Grafana-Dashboards)
+- [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack)
 
 </details>
 
