@@ -1,4 +1,4 @@
-**[Home](Home)** | **[Reading order](Reading-Order)**
+**[Home](Home)** | **[Reading order](Reading-Order)** | **[Why this exists](Why-This-Exists)**
 
 <details open>
 <summary><b>Core path: read in this order</b></summary>
