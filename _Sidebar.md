@@ -34,6 +34,7 @@
 - [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
 - [Labs: break it on purpose](Labs-Break-It-on-Purpose)
 - [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
+- [Teardown checklist](Teardown-Checklist)
 - [Settings reference](Settings-Reference)
 - [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets)
 
