@@ -79,6 +79,12 @@ The [Threat model](Threat-Model) is core step 19.
 
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
 - [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
+    - Side page: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here)
+        - [What deception is](Deception-and-Honeypots-What-Deception-Is)
+        - [Deception safety and law](Deception-and-Honeypots-Safety-and-Law)
+        - [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary)
+        - [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host)
+        - [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM)
 - [Cloud telemetry: what and why (unverified draft)](Cloud-Telemetry-What-and-Why)
 - [Multiple sites and identity (unverified draft)](Multiple-Sites-and-Identity)
 - [Telemetry crosses the trust boundary (unverified draft)](Telemetry-Crosses-the-Trust-Boundary)
