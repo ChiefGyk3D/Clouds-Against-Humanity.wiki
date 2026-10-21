@@ -6,6 +6,7 @@
 1. [Start here if you are new](Start-Here-If-You-Are-New)
 2. [What is the cloud](What-Is-the-Cloud)
 3. [Networking basics](Networking-Basics-for-This-Project)
+    - Side page: [How a web request works](How-a-Web-Request-Works)
 4. [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
     - Side page: [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
     - Side page: [Hashing, encryption and keys](Hashing-Encryption-and-Keys)
