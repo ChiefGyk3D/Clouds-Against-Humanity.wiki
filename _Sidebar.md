@@ -17,6 +17,7 @@
 9. [Enterprise habits](Enterprise-Engineering-Habits)
 10. [Architecture overview](Architecture-Overview)
 11. [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+    - Side page: [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
 12. [Twingate](Twingate)
 13. [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
     - Side page: [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet)
