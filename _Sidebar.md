@@ -12,6 +12,7 @@
 6. [Git and pull requests](Git-GitHub-and-Pull-Requests)
     - Side page: [Git from zero: your first change](Git-From-Zero)
 7. [Containers and Docker (optional)](Containers-and-Docker-Basics)
+    - Side page: [Linux for enterprise beginners](Linux-for-Enterprise-Beginners)
 8. [How money works](How-Money-Works-in-the-Cloud)
 9. [Enterprise habits](Enterprise-Engineering-Habits)
 10. [Architecture overview](Architecture-Overview)
