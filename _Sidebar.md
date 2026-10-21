@@ -11,6 +11,7 @@
 5. [Infrastructure as code](What-Is-Infrastructure-as-Code)
 6. [Git and pull requests](Git-GitHub-and-Pull-Requests)
     - Side page: [Git from zero: your first change](Git-From-Zero)
+    - Foundations side page: [The terminal and your first script](Terminal-and-Your-First-Script)
 7. [Containers and Docker (optional)](Containers-and-Docker-Basics)
     - Side page: [Linux for enterprise beginners](Linux-for-Enterprise-Beginners)
 8. [How money works](How-Money-Works-in-the-Cloud)
