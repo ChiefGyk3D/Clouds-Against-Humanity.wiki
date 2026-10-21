@@ -57,7 +57,7 @@ The rest of this track is on the core path; see [Reading order](Reading-Order#un
 </details>
 
 <details>
-<summary><b>Track: security and threat modelling</b></summary>
+<summary><b>Track: security and threat modeling</b></summary>
 
 - [Threat model exercise](Threat-Model-Exercise)
 - [Threat Dragon exercise](Threat-Dragon-Exercise)
