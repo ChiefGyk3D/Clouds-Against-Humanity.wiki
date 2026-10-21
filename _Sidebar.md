@@ -46,6 +46,7 @@
 
 - [Why I picked these tools](Why-I-Picked-These-Tools)
 - [Terraform reference](Terraform-Reference)
+- [From commit to pipeline](From-Commit-to-Pipeline)
 - [Trace one change end to end](Trace-One-Change-End-to-End)
 
 The rest of this track is on the core path; see [Reading order](Reading-Order#understand-the-design).
