@@ -173,6 +173,7 @@ Not a path. Open these when you need them; every one is linked from the sidebar.
 | [Terraform reference](Terraform-Reference) | You want every variable, resource and output explained line by line. |
 | [Lessons learned](Lessons-Learned) | You want the things that broke during the build, and what fixed them. |
 | [Roadmap](Roadmap) | You want to know what is built and what is only planned. |
+| [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) | You wonder why the droplets have public addresses and no NAT gateway. A side page to [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls); not counted in the path totals. |
 | [How this project is planned](How-This-Project-Is-Planned) | You want to know how the work is organised: the board, sprints, sizes, definition of done. |
 | [Screenshots policy](Screenshots-Policy) | You are adding a picture to a page, or want to know why a console is described but not shown. |
 | [Home](Home) | You want the short version, the diagram and the current state. |
