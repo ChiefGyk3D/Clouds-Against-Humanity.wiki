@@ -7,6 +7,7 @@
 2. [What is the cloud](What-Is-the-Cloud)
 3. [Networking basics](Networking-Basics-for-This-Project)
 4. [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+    - Side page: [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
 5. [Infrastructure as code](What-Is-Infrastructure-as-Code)
 6. [Git and pull requests](Git-GitHub-and-Pull-Requests)
     - Side page: [Git from zero: your first change](Git-From-Zero)
