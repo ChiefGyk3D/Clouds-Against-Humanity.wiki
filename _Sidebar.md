@@ -39,6 +39,7 @@
     - Side page: [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet)
 14. [Droplet hardening](Droplet-Hardening)
     - Foundations side page: [Backups, recovery and patching](Backups-Recovery-and-Patching)
+    - Foundations side page: [First hour on a new system: updates and a baseline](First-Hour-on-a-New-System-Updates-and-Baseline)
     - Foundations side page: [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites)
 15. [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
     - Foundations side page: [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
