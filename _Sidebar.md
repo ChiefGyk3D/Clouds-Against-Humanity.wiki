@@ -23,6 +23,7 @@
     - Foundations side page: [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models)
 8. [How money works](How-Money-Works-in-the-Cloud)
 9. [Enterprise habits](Enterprise-Engineering-Habits)
+    - Foundations side page: [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation)
 10. [Architecture overview](Architecture-Overview)
 11. [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
     - Side page: [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
