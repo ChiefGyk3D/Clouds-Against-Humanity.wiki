@@ -1,4 +1,4 @@
-**[Home](Home)** | **[Reading order](Reading-Order)** | **[Why this exists](Why-This-Exists)**
+**[Home](Home)** | **[Reading order](Reading-Order)** | **[Why this exists](Why-This-Exists)** | **[Give feedback](Give-Feedback-and-Open-an-Issue)**
 
 <details open>
 <summary><b>Core path: read in this order</b></summary>
@@ -139,6 +139,7 @@ The [Threat model](Threat-Model) is core step 19.
 - [Troubleshooting index](Troubleshooting-Index)
 - [Settings reference](Settings-Reference)
 - [Terraform reference](Terraform-Reference)
+- [Give feedback and open an issue](Give-Feedback-and-Open-an-Issue)
 - [How this project is planned](How-This-Project-Is-Planned)
 - [Screenshots policy](Screenshots-Policy)
 - [Stage 0 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md)
