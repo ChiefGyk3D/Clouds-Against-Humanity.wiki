@@ -49,6 +49,7 @@
 16. [Spacelift](Spacelift)
     - Foundations side page: [Spacelift from zero](Spacelift-From-Zero)
 17. [Doppler and secrets](Doppler-and-Secrets)
+    - Foundations side page: [Secrets from day one: a password manager, Doppler for every asset, and the .env rules](Secrets-From-Day-One)
 18. [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
 19. [Threat model](Threat-Model)
 20. [Lessons learned](Lessons-Learned)
