@@ -38,6 +38,7 @@
 15. [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
     - Foundations side page: [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
 16. [Spacelift](Spacelift)
+    - Foundations side page: [Spacelift from zero](Spacelift-From-Zero)
 17. [Doppler and secrets](Doppler-and-Secrets)
 18. [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
 19. [Threat model](Threat-Model)
