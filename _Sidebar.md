@@ -92,6 +92,8 @@ The [Threat model](Threat-Model) is core step 19.
         - [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary)
         - [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host)
         - [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM)
+        - [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet)
+        - [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home)
 - [Cloud telemetry: what and why (unverified draft)](Cloud-Telemetry-What-and-Why)
 - [Multiple sites and identity (unverified draft)](Multiple-Sites-and-Identity)
 - [Telemetry crosses the trust boundary (unverified draft)](Telemetry-Crosses-the-Trust-Boundary)
