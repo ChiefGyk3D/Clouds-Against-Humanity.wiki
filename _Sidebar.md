@@ -9,6 +9,7 @@
     - Side page: [How a web request works](How-a-Web-Request-Works)
     - Foundations side page: [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website)
     - Foundations side page: [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand)
+    - Foundations side page: [Behind a CDN: real client IPs, why an IP is a weak identifier, and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics)
     - Foundations side page: [Packet filters compared: iptables, nftables, UFW, pf](Packet-Filters-Compared-iptables-nftables-ufw-pf)
     - Foundations side page: [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
 4. [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
