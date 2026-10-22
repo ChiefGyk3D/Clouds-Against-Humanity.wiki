@@ -25,6 +25,7 @@
 11. [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
     - Side page: [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
 12. [Twingate](Twingate)
+    - Side page: [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
 13. [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
     - Side page: [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet)
 14. [Droplet hardening](Droplet-Hardening)
