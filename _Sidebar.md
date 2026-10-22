@@ -27,6 +27,7 @@
 10. [Architecture overview](Architecture-Overview)
 11. [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
     - Side page: [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
+    - Foundations side page: [Threats in plain words](Threats-in-Plain-Words)
 12. [Twingate](Twingate)
     - Side page: [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
 13. [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
