@@ -122,6 +122,7 @@ The [Threat model](Threat-Model) is core step 19.
 
 - [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud)
 - [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences)
+- [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
 - [Enterprise change management for beginners (not used here)](Enterprise-Change-Management-for-Beginners)
 - [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale)
 - [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
