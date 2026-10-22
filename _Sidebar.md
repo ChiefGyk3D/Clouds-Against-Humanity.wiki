@@ -14,6 +14,7 @@
     - Foundations side page: [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
 5. [Infrastructure as code](What-Is-Infrastructure-as-Code)
     - Foundations side page: [Data formats and config files: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL)
+    - Foundations side page: [Build and destroy a bunch: one stack per service](Build-and-Destroy-Stack-Per-Service)
     - Foundations side page: [OpenTofu from zero: init, plan, apply, destroy](OpenTofu-From-Zero)
 6. [Git and pull requests](Git-GitHub-and-Pull-Requests)
     - Side page: [Git from zero: your first change](Git-From-Zero)
