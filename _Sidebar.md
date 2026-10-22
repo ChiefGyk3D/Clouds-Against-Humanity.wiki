@@ -101,6 +101,7 @@ The [Threat model](Threat-Model) is core step 19.
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
 - [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
     - Foundations side page: [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics)
+    - Side page: [File integrity and alerting: Tripwire, AIDE, Wazuh FIM, auditd, fail2ban](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh)
     - Foundations side page: [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata)
     - Side page: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here)
         - [What deception is](Deception-and-Honeypots-What-Deception-Is)
