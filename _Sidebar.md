@@ -19,6 +19,7 @@
     - Foundations side page: [The terminal and your first script](Terminal-and-Your-First-Script)
 7. [Containers and Docker (optional)](Containers-and-Docker-Basics)
     - Side page: [Linux for enterprise beginners](Linux-for-Enterprise-Beginners)
+    - Foundations side page: [Windows, Active Directory and macOS in the enterprise](Windows-Active-Directory-and-macOS-in-the-Enterprise)
     - Foundations side page: [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models)
 8. [How money works](How-Money-Works-in-the-Cloud)
 9. [Enterprise habits](Enterprise-Engineering-Habits)
