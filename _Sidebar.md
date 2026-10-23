@@ -12,6 +12,7 @@
     - Foundations side page: [Behind a CDN: real client IPs, why an IP is a weak identifier, and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics)
     - Foundations side page: [Packet filters compared: iptables, nftables, UFW, pf](Packet-Filters-Compared-iptables-nftables-ufw-pf)
     - Foundations side page: [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
+    - Foundations side page: [IPv6: why adoption is slow, why this project is IPv4-only, and how to handle it safely](IPv6-Adoption-and-Handling-It-Safely)
 4. [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
     - Side page: [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
     - Side page: [Hashing, encryption and keys](Hashing-Encryption-and-Keys)
