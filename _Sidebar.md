@@ -161,6 +161,7 @@ The [Threat model](Threat-Model) is core step 19.
 - [Troubleshooting index](Troubleshooting-Index)
 - [Settings reference](Settings-Reference)
 - [Project status](Project-Status)
+- [Repository growth](Repository-Growth)
 - [Terraform reference](Terraform-Reference)
 - [Give feedback and open an issue](Give-Feedback-and-Open-an-Issue)
 - [How this project is planned](How-This-Project-Is-Planned)
