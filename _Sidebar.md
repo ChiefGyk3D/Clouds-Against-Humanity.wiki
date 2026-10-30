@@ -67,13 +67,14 @@ file does not match the manifest. -->
 </details>
 
 <details>
-<summary><b>Foundations: infrastructure as code</b> (6)</summary>
+<summary><b>Foundations: infrastructure as code</b> (7)</summary>
 
 - [Git from zero](Git-From-Zero)
 - [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL)
 - [OpenTofu from zero](OpenTofu-From-Zero)
 - [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
 - [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service)
+- [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production) (unbuilt)
 - [Spacelift from zero](Spacelift-From-Zero)
 
 </details>
