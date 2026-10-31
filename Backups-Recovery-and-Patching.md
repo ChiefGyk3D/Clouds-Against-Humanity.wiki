@@ -1,6 +1,6 @@
 # Backups, recovery and patching
 
-Side page to the start-from-zero pages. Read it after [Droplet hardening](Droplet-Hardening) (core step 14), whose "Updates" table it explains from the ground up, and after [How money works in the cloud](How-Money-Works-in-the-Cloud) (core step 8) if the price of a backup is new to you. It does not repeat the Enterprise page on [high availability, disaster recovery and backups](Enterprise-Infrastructure-Differences#high-availability-disaster-recovery-and-backups); it makes you take a backup, lose the original, and time the way back. Next: [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules).
+Side page to the start-from-zero pages. Read it after [Droplet hardening](Droplet-Hardening) (core step 14), whose "Updates" table it explains from the ground up, and after [How money works in the cloud](How-Money-Works-in-the-Cloud) (core step 8) if the price of a backup is new to you. It does not repeat the Enterprise page on [high availability, disaster recovery and backups](Enterprise-Infrastructure-Differences#high-availability-disaster-recovery-and-backups); it makes you take a backup, lose the original, and time the way back. If "protect what, from what" is still fuzzy, read [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability) first: availability is the property this page is about. Next: [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
