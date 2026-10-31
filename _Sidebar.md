@@ -28,21 +28,17 @@ file does not match the manifest. -->
 19. [Threat model](Threat-Model)
 20. [Lessons learned](Lessons-Learned)
 21. [Roadmap](Roadmap)
+- [Full list (21)](Contents#core-path-read-in-this-order)
 
 </details>
 
 <details>
 <summary><b>Foundations: OS and Linux</b> (9)</summary>
 
-- [Backups, recovery and patching](Backups-Recovery-and-Patching)
-- [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline)
 - [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) (est. steps)
-- [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates)
-- [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS)
 - [The terminal and your first script](Terminal-and-Your-First-Script)
 - [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) (draft)
-- [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models)
-- [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- [Full list (9)](Contents#foundations-os-and-linux)
 
 </details>
 
@@ -50,10 +46,9 @@ file does not match the manifest. -->
 <summary><b>Foundations: networking</b> (5)</summary>
 
 - [How a web request works](How-a-Web-Request-Works)
-- [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website)
 - [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand)
-- [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics)
 - [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- [Full list (5)](Contents#foundations-networking)
 
 </details>
 
@@ -61,10 +56,9 @@ file does not match the manifest. -->
 <summary><b>Foundations: identity and secrets</b> (5)</summary>
 
 - [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
-- [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
 - [Hashing, encryption and keys](Hashing-Encryption-and-Keys)
-- [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach)
 - [Secrets from day one](Secrets-From-Day-One)
+- [Full list (5)](Contents#foundations-identity-and-secrets)
 
 </details>
 
@@ -72,12 +66,9 @@ file does not match the manifest. -->
 <summary><b>Foundations: infrastructure as code</b> (7)</summary>
 
 - [Git from zero](Git-From-Zero)
-- [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL)
 - [OpenTofu from zero](OpenTofu-From-Zero)
-- [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
-- [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service)
 - [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production) (unbuilt)
-- [Spacelift from zero](Spacelift-From-Zero)
+- [Full list (7)](Contents#foundations-infrastructure-as-code)
 
 </details>
 
@@ -87,7 +78,7 @@ file does not match the manifest. -->
 - [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero)
 - [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites)
 - [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) (draft)
-- [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+- [Full list (4)](Contents#foundations-web-hosting)
 
 </details>
 
@@ -96,10 +87,8 @@ file does not match the manifest. -->
 
 - [Threats in plain words](Threats-in-Plain-Words)
 - [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit)
-- [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection)
-- [Threat model exercise](Threat-Model-Exercise)
-- [Threat Dragon exercise](Threat-Dragon-Exercise)
 - [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+- [Full list (6)](Contents#foundations-security-tools-and-threat-modeling)
 
 </details>
 
@@ -108,12 +97,8 @@ file does not match the manifest. -->
 
 - [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf)
 - [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata)
-- [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh)
-- [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
-- [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) (draft)
-- [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) (draft)
 - [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) (draft)
-- [DMZ hardening checklist](DMZ-Hardening-Checklist) (draft)
+- [Full list (8)](Contents#foundations-network-and-host-defense)
 
 </details>
 
@@ -122,34 +107,18 @@ file does not match the manifest. -->
 
 - [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here)
 - [What deception is](Deception-and-Honeypots-What-Deception-Is) (est. steps)
-- [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) (est. steps)
 - [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary)
-- [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host)
-- [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM)
-- [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet)
-- [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) (est. steps)
-- [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) (est. steps)
-- [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) (est. steps)
-- [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- [Full list (11)](Contents#foundations-deception-and-honeypots)
 
 </details>
 
 <details>
 <summary><b>Detection and monitoring</b> (13)</summary>
 
-- [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
-- [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) (unbuilt)
 - [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics)
-- [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) (est. steps)
-- [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) (draft)
-- [Multiple sites and identity](Multiple-Sites-and-Identity) (draft)
-- [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) (draft)
-- [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) (draft)
 - [Build your own mini SOC](Build-Your-Own-Mini-SOC) (draft)
-- [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook) (unbuilt)
-- [Grafana dashboards](Grafana-Dashboards)
 - [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) (est. steps)
-- [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack)
+- [Full list (13)](Contents#detection-and-monitoring)
 
 </details>
 
@@ -158,10 +127,8 @@ file does not match the manifest. -->
 
 - [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud)
 - [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences)
-- [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners)
-- [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale)
 - [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation)
-- [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
+- [Full list (6)](Contents#foundations-enterprise-practice)
 
 </details>
 
@@ -169,6 +136,7 @@ file does not match the manifest. -->
 <summary><b>Foundations: data governance</b> (1)</summary>
 
 - [Cross-tenant data flows, governance, retention and DLP](Cross-Tenant-Data-Governance-Retention-and-DLP)
+- [Full list (1)](Contents#foundations-data-governance)
 
 </details>
 
@@ -178,14 +146,7 @@ file does not match the manifest. -->
 - [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
 - [Labs: break it on purpose](Labs-Break-It-on-Purpose)
 - [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
-- [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets)
-- [Teardown checklist](Teardown-Checklist)
-- [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
-- [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
-- [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) (draft)
-- [Why I picked these tools](Why-I-Picked-These-Tools)
-- [From commit to pipeline](From-Commit-to-Pipeline)
-- [Trace one change end to end](Trace-One-Change-End-to-End)
+- [Full list (11)](Contents#stage-guides-and-design)
 
 </details>
 
@@ -194,14 +155,9 @@ file does not match the manifest. -->
 
 - [Why the clouds differ](Why-the-Clouds-Differ) (draft)
 - [AWS: account preparation](Provider-AWS-Account-Preparation) (draft)
-- [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) (draft)
-- [AWS: where the money goes](Provider-AWS-Cost-Lesson) (draft)
 - [Azure: account preparation](Provider-Azure-Account-Preparation) (draft)
-- [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) (draft)
-- [Azure: where the money goes](Provider-Azure-Cost-Lesson) (draft)
 - [GCP: account preparation](Provider-GCP-Account-Preparation) (draft)
-- [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) (draft)
-- [GCP: where the money goes](Provider-GCP-Cost-Lesson) (draft)
+- [Full list (10)](Contents#other-clouds)
 
 </details>
 
@@ -210,21 +166,17 @@ file does not match the manifest. -->
 
 - [Glossary](Glossary)
 - [Settings reference](Settings-Reference)
-- [Terraform reference](Terraform-Reference)
 - [Troubleshooting index](Troubleshooting-Index)
-- [Cost](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/cost.md)
-- [Secrets runbook](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md)
-- [Stage 0 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md)
-- [Stage 1 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/01-access.md)
+- [Full list (8)](Contents#reference)
 
 </details>
 
 <details>
 <summary><b>Project process</b> (4)</summary>
 
-- [How this project is planned](How-This-Project-Is-Planned)
 - [Project status](Project-Status)
 - [Repository growth](Repository-Growth)
 - [Screenshots policy](Screenshots-Policy)
+- [Full list (4)](Contents#project-process)
 
 </details>
