@@ -102,13 +102,14 @@ file does not match the manifest. -->
 </details>
 
 <details>
-<summary><b>Foundations: network and host defense</b> (7)</summary>
+<summary><b>Foundations: network and host defense</b> (8)</summary>
 
 - [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf)
 - [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata)
 - [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh)
 - [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
 - [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) (draft)
+- [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) (draft)
 - [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) (draft)
 - [DMZ hardening checklist](DMZ-Hardening-Checklist) (draft)
 
