@@ -133,11 +133,12 @@ file does not match the manifest. -->
 </details>
 
 <details>
-<summary><b>Detection and monitoring</b> (12)</summary>
+<summary><b>Detection and monitoring</b> (13)</summary>
 
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape)
 - [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) (unbuilt)
 - [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics)
+- [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) (est. steps)
 - [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) (draft)
 - [Multiple sites and identity](Multiple-Sites-and-Identity) (draft)
 - [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) (draft)
