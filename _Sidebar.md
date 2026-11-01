@@ -84,7 +84,7 @@ file does not match the manifest. -->
 - [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
 - [Full list (4)](Contents#foundations-web-hosting)
 </details>
-<details><summary><b>Foundations: security tools and threat modeling</b> (8)</summary>
+<details><summary><b>Foundations: security tools and threat modeling</b> (9)</summary>
 
 - [Threats in plain words](Threats-in-Plain-Words)
 - [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit)
@@ -93,8 +93,9 @@ file does not match the manifest. -->
 - [Threat model exercise](Threat-Model-Exercise)
 - [Threat Dragon exercise](Threat-Dragon-Exercise)
 - [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) (draft)
+- [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) (draft)
 - [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN) (draft)
-- [Full list (8)](Contents#foundations-security-tools-and-threat-modeling)
+- [Full list (9)](Contents#foundations-security-tools-and-threat-modeling)
 </details>
 <details><summary><b>Foundations: network and host defense</b> (8)</summary>
 
