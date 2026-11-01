@@ -69,7 +69,7 @@ file does not match the manifest. -->
 - [Threat Dragon exercise](Threat-Dragon-Exercise)
 - [Full list (6)](Contents#security-tools-and-threat-modeling)
 </details>
-<details><summary><b>Track 2: Defend and detect</b> (33)</summary>
+<details><summary><b>Track 2: Defend and detect</b> (34)</summary>
 
 <details><summary>Network and host defense (9)</summary>
 
@@ -83,15 +83,15 @@ file does not match the manifest. -->
 - [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) · [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) · [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) (est. steps) · [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) (est. steps) · [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) (est. steps)
 - [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
 </details>
-<details><summary>Detection and monitoring (13)</summary>
+<details><summary>Detection and monitoring (14)</summary>
 
 - [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) · [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) · [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) (unbuilt) · [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) (est. steps)
-- [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) (draft) · [Multiple sites and identity](Multiple-Sites-and-Identity) (draft) · [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) (draft) · [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) (draft)
-- [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) (est. steps) · [Grafana dashboards](Grafana-Dashboards) · [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) · [Build your own mini SOC](Build-Your-Own-Mini-SOC) (draft)
-- [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook) (unbuilt)
+- [Detecting Tor, I2P and VPN on a network](Detecting-and-Managing-Tor-I2P-and-VPN-on-a-Network-the-Defenders-View) (draft) · [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) (draft) · [Multiple sites and identity](Multiple-Sites-and-Identity) (draft)
+- [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) (draft) · [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) (draft) · [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) (est. steps) · [Grafana dashboards](Grafana-Dashboards)
+- [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) · [Build your own mini SOC](Build-Your-Own-Mini-SOC) (draft) · [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook) (unbuilt)
 </details>
 
-- [Full list (33)](Contents#track-2-defend-and-detect)
+- [Full list (34)](Contents#track-2-defend-and-detect)
 </details>
 <details><summary><b>Track 3: Privacy, anonymity and cryptocurrency</b> (17)</summary>
 
