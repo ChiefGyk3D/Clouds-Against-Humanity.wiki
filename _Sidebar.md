@@ -33,12 +33,12 @@ file does not match the manifest. -->
 </details>
 
 <details>
-<summary><b>Foundations: OS and Linux</b> (11)</summary>
+<summary><b>Foundations: OS and Linux</b> (12)</summary>
 
 - [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) (est. steps)
 - [The terminal and your first script](Terminal-and-Your-First-Script)
 - [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) (draft)
-- [Full list (11)](Contents#foundations-os-and-linux)
+- [Full list (12)](Contents#foundations-os-and-linux)
 
 </details>
 
