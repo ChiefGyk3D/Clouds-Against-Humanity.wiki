@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 [Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > The browsing setups compared
 
-Previous: [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / Next: [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
+Previous: [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / Next: [OPSEC for Tor and I2P](OPSEC-for-Tor-and-I2P-That-Holds-Up-Identities-Layers-Metadata-and-Habits)
 <!-- END GENERATED PAGE NAV top -->
 
 Page 5 of a seven-page series on VPNs, Tor and I2P. Read it when you know that Tor hides your network address and you want to know what to run it in: a browser on the computer you already use, a browser with a Tor window, a pair of virtual machines, a USB stick that forgets everything, or a whole desktop built from isolated virtual machines. It draws the trust boundary of each setup, states the threat model each one fits, puts all five against the same nine threats, and says plainly why the answer is "it depends" and not "the one with the most layers". It also covers Kali and ParrotOS, because "which operating system" is the question that follows, and one clearly marked section is the maintainer's own opinion about running Tails or Kali every day.
@@ -502,12 +502,12 @@ Every row carries a status: **Read** means the sentence is on the page named, re
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 Where you are: [Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > The browsing setups compared
 
-Previous: [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / Next: [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
+Previous: [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / Next: [OPSEC for Tor and I2P](OPSEC-for-Tor-and-I2P-That-Holds-Up-Identities-Layers-Metadata-and-Habits)
 
-In this track: [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency), 15 pages
+In this track: [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency), 16 pages
 
 - Cryptography and privacy: [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys) / [Privacy, security and anonymity](Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet) / [Privacy versus security](Privacy-vs-Security-Blinds-and-Locks-Physical-Security-and-Monero)
-- Tor, I2P, VPN and browsing: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) / [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / [How Tor works in depth](How-Tor-Works-in-Depth-Circuits-Relays-Directory-Authorities-and-Onion-Services) / [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / **The browsing setups compared** / [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
+- Tor, I2P, VPN and browsing: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) / [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / [How Tor works in depth](How-Tor-Works-in-Depth-Circuits-Relays-Directory-Authorities-and-Onion-Services) / [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / **The browsing setups compared** / [OPSEC for Tor and I2P](OPSEC-for-Tor-and-I2P-That-Holds-Up-Identities-Layers-Metadata-and-Habits) / [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
 - Cryptocurrency: [Blockchain fundamentals](Blockchain-Fundamentals-Hashes-Blocks-Nodes-Consensus-and-Forks) / [How Bitcoin works](How-Bitcoin-Works-Keys-UTXOs-Mining-and-Why-It-Is-Pseudonymous-and-Traceable) / [How Monero works](How-Monero-Works-Compared-with-Bitcoin-and-Ethereum-DeFi-Mixers-Swaps-and-Ransomware) / [Wallets and key custody](Wallets-and-Key-Custody-Hot-and-Cold-Hardware-Wallets-Recovery-Shamir-and-Multisig) / [Running Monero properly](Running-Monero-Properly-Hardware-Wallet-Qubes-and-Whonix-Offline-Wallet-and-PiNodeXMR)
 - Radio and off-grid: [Radio and off-grid communication](Radio-Off-Grid-Communication-LoRa-Meshtastic-Reticulum-Ham-and-SIGINT)
 
