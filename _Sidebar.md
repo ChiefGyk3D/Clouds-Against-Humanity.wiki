@@ -130,13 +130,13 @@ file does not match the manifest. -->
 
 - [Full list (9)](Contents#track-4-grc-and-law)
 </details>
-<details><summary><b>Track 5: Build and operate</b> (31)</summary>
+<details><summary><b>Track 5: Build and operate</b> (32)</summary>
 
-<details><summary>Stage guides and design (11)</summary>
+<details><summary>Stage guides and design (12)</summary>
 
 - [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) · [Labs: break it on purpose](Labs-Break-It-on-Purpose) · [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) · [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) · [Teardown checklist](Teardown-Checklist)
-- [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) · [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) · [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) (draft) · [Why I picked these tools](Why-I-Picked-These-Tools)
-- [From commit to pipeline](From-Commit-to-Pipeline) · [Trace one change end to end](Trace-One-Change-End-to-End)
+- [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example) (draft) · [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) · [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
+- [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) (draft) · [Why I picked these tools](Why-I-Picked-These-Tools) · [From commit to pipeline](From-Commit-to-Pipeline) · [Trace one change end to end](Trace-One-Change-End-to-End)
 </details>
 <details><summary>Other clouds (10)</summary>
 
@@ -154,7 +154,7 @@ file does not match the manifest. -->
 - [How this project is planned](How-This-Project-Is-Planned) · [Project status](Project-Status) · [Repository growth](Repository-Growth) · [Screenshots policy](Screenshots-Policy)
 </details>
 
-- [Full list (31)](Contents#track-5-build-and-operate)
+- [Full list (32)](Contents#track-5-build-and-operate)
 </details>
 <details><summary><b>Reference</b> (8)</summary>
 
