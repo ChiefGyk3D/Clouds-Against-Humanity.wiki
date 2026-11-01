@@ -53,12 +53,12 @@ file does not match the manifest. -->
 </details>
 
 <details>
-<summary><b>Foundations: identity and secrets</b> (7)</summary>
+<summary><b>Foundations: identity and secrets</b> (8)</summary>
 
 - [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
 - [Hashing, encryption and keys](Hashing-Encryption-and-Keys)
 - [Secrets from day one](Secrets-From-Day-One)
-- [Full list (7)](Contents#foundations-identity-and-secrets)
+- [Full list (8)](Contents#foundations-identity-and-secrets)
 
 </details>
 
