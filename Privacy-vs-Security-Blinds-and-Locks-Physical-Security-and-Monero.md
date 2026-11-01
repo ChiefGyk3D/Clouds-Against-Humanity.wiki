@@ -1,5 +1,11 @@
 # Privacy versus security: blinds and locks, with physical security and Monero as the example
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > Privacy versus security
+
+Previous: [Privacy, security and anonymity](Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet) / Next: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the start-from-zero pages. Read it after [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability) and [Threat model](Threat-Model), or at any point you have caught yourself saying "it is private, so it is secure" (or the other way round). It sets out one picture, blinds and drapes against locks and alarms, and uses it three ways: the overlap and the differences, Monero as a worked example, and the physical side of security, where a door, a drive in a drawer and a badge are all part of the system. It does not repeat the pages it points at. Next: the lesson on Tor and I2P and the lesson on cryptography (named here in plain text; they are issues 358 and 360 and are not merged yet).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -281,3 +287,25 @@ Pages were downloaded and read on **2026-10-31**. Status words: **Read** means I
 | A lock is a delay, not a wall; the human is the weakest and strongest part; the hobby teaches layering | My reading | **est.**, not a source claim |
 | A clean desk policy | General practice | **est.**, not read in a standard |
 | No script appears on this page | | Nothing run |
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > Privacy versus security
+
+Previous: [Privacy, security and anonymity](Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet) / Next: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths)
+
+In this track: [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency), 15 pages
+
+- Cryptography and privacy: [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys) / [Privacy, security and anonymity](Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet) / **Privacy versus security**
+- Tor, I2P, VPN and browsing: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) / [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / [How Tor works in depth](How-Tor-Works-in-Depth-Circuits-Relays-Directory-Authorities-and-Onion-Services) / [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / [The browsing setups compared](The-Browsing-Setups-Compared-Tor-Browser-Brave-Whonix-Tails-and-Qubes-with-Whonix) / [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
+- Cryptocurrency: [Blockchain fundamentals](Blockchain-Fundamentals-Hashes-Blocks-Nodes-Consensus-and-Forks) / [How Bitcoin works](How-Bitcoin-Works-Keys-UTXOs-Mining-and-Why-It-Is-Pseudonymous-and-Traceable) / [How Monero works](How-Monero-Works-Compared-with-Bitcoin-and-Ethereum-DeFi-Mixers-Swaps-and-Ransomware) / [Wallets and key custody](Wallets-and-Key-Custody-Hot-and-Cold-Hardware-Wallets-Recovery-Shamir-and-Multisig) / [Running Monero properly](Running-Monero-Properly-Hardware-Wallet-Qubes-and-Whonix-Offline-Wallet-and-PiNodeXMR)
+- Radio and off-grid: [Radio and off-grid communication](Radio-Off-Grid-Communication-LoRa-Meshtastic-Reticulum-Ham-and-SIGINT)
+
+Related pages:
+
+- [Threat model](Threat-Model)
+- [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability)
+- [Cross-tenant data flows, governance, retention and DLP](Cross-Tenant-Data-Governance-Retention-and-DLP)
+- [Backups deep dive](Backups-Deep-Dive-3-2-1-1-0-Immutability-and-Restore-Testing)
+- [US privacy law and the patchwork](US-Privacy-Law-No-General-Right-the-Patchwork-Data-Brokers-Social-Security-Numbers-and-License-Plate-Readers)
+- [Secrets from day one](Secrets-From-Day-One)
+<!-- END GENERATED PAGE NAV bottom -->

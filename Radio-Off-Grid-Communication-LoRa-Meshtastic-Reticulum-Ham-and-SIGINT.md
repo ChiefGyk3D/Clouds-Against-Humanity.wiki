@@ -1,5 +1,11 @@
 # Radio and off-grid communication: what still works when the internet and the power do not
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > Radio and off-grid communication
+
+Previous: [Running Monero properly](Running-Monero-Properly-Hardware-Wallet-Qubes-and-Whonix-Offline-Wallet-and-PiNodeXMR)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the continuity pages. Read it after [Business continuity and disaster recovery](Business-Continuity-and-Disaster-Recovery-BCP-and-DR), which asks what must keep working, who does what and in what order it comes back, and after [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability), because everything here is about availability and about what a listener can learn. That lesson's contact tree has a hole in it: every channel on it usually needs the internet. This page is about the channels that do not. It covers wifi and the other radios beside it, LoRa mesh systems (Meshtastic, MeshCore and Reticulum), amateur radio, GMRS and FRS, CB, a careful overview of signals intelligence (SIGINT) with the legal rules first, and what a radio fallback could and could not do for this project. For what a key is and how it is lost, read [Hashing, encryption and keys](Hashing-Encryption-and-Keys); the cryptography lesson (issue 360) goes deeper and is named here in plain text because it may not be merged yet.
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -609,3 +615,25 @@ Every source claim on this page, with where it was read. Statuses: **Read** mean
 | Log shipping uses Twingate to a home manager; agent buffering not checked | `docs/stages/02-telemetry.md`, `docs/wiki/Stage-2-Home-Side-Runbook.md` | Read 2026-10-31 in this repository |
 | The script and its two outputs | This page, Exercise 2 | Observed 2026-10-31, Python 3.13.5 |
 | Maintainer facts: General class license; runs Meshtastic, MeshCore, Reticulum, ham radio and GMRS | The maintainer's own answers, 2026-10-31 | Stated by the maintainer; nothing else about his gear or experience is claimed |
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > Radio and off-grid communication
+
+Previous: [Running Monero properly](Running-Monero-Properly-Hardware-Wallet-Qubes-and-Whonix-Offline-Wallet-and-PiNodeXMR)
+
+In this track: [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency), 15 pages
+
+- Cryptography and privacy: [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys) / [Privacy, security and anonymity](Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet) / [Privacy versus security](Privacy-vs-Security-Blinds-and-Locks-Physical-Security-and-Monero)
+- Tor, I2P, VPN and browsing: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) / [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / [How Tor works in depth](How-Tor-Works-in-Depth-Circuits-Relays-Directory-Authorities-and-Onion-Services) / [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / [The browsing setups compared](The-Browsing-Setups-Compared-Tor-Browser-Brave-Whonix-Tails-and-Qubes-with-Whonix) / [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
+- Cryptocurrency: [Blockchain fundamentals](Blockchain-Fundamentals-Hashes-Blocks-Nodes-Consensus-and-Forks) / [How Bitcoin works](How-Bitcoin-Works-Keys-UTXOs-Mining-and-Why-It-Is-Pseudonymous-and-Traceable) / [How Monero works](How-Monero-Works-Compared-with-Bitcoin-and-Ethereum-DeFi-Mixers-Swaps-and-Ransomware) / [Wallets and key custody](Wallets-and-Key-Custody-Hot-and-Cold-Hardware-Wallets-Recovery-Shamir-and-Multisig) / [Running Monero properly](Running-Monero-Properly-Hardware-Wallet-Qubes-and-Whonix-Offline-Wallet-and-PiNodeXMR)
+- Radio and off-grid: **Radio and off-grid communication**
+
+Related pages:
+
+- [Business continuity and disaster recovery](Business-Continuity-and-Disaster-Recovery-BCP-and-DR)
+- [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability)
+- [Backups, recovery and patching](Backups-Recovery-and-Patching)
+- [Backups deep dive](Backups-Deep-Dive-3-2-1-1-0-Immutability-and-Restore-Testing)
+- [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet)
+- [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
+<!-- END GENERATED PAGE NAV bottom -->

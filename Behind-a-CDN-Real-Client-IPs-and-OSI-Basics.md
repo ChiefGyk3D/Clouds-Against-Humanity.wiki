@@ -1,5 +1,11 @@
 # Behind a CDN: real client IPs, why an IP is a weak identifier, and OSI basics
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Behind a CDN: real client IPs and OSI basics
+
+Previous: [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / Next: [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the start-from-zero pages. Read it after [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) (which puts a site behind Cloudflare and locks the server to it) and [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand), and beside [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI), whose loopback lab this page borrows its vocabulary from. It answers one practical question (when a CDN stands in front of your server, whose address does your server see, and what breaks if it sees the wrong one?) and then two bigger ones that the answer leads to: how much an IP address can tell you about anybody, and where in the layered model of networking each of this project's controls sits. Next: [Reading order](Reading-Order).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -1010,3 +1016,24 @@ All read-only requests; retrieved 2026-10-22 unless stated.
 Not verified, plainly: every PowerShell command; macOS and Windows; Apache `mod_remoteip` and fail2ban in practice; any real CDN, cloud load balancer or firewall; the Cloudflare dashboard steps; ISO/IEC 7498-1 itself; the two SIEM repositories' code; and anything about how a particular ISP, mobile carrier, VPN or proxy network assigns addresses. The lab proves the logic of the trust rule in Nginx 1.26.3 on loopback, not the behavior of a real CDN's network.
 
 Next: [Reading order](Reading-Order), to choose the next page. Back to [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) for the origin lock this page builds on.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Behind a CDN: real client IPs and OSI basics
+
+Previous: [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / Next: [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / [The terminal and your first script](Terminal-and-Your-First-Script) / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / **Behind a CDN: real client IPs and OSI basics** / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / [Hashing, encryption and keys](Hashing-Encryption-and-Keys) / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website)
+- [How a web request works](How-a-Web-Request-Works)
+- [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
+- [Hashing, encryption and keys](Hashing-Encryption-and-Keys)
+<!-- END GENERATED PAGE NAV bottom -->

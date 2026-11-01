@@ -1,5 +1,11 @@
 # Red and blue as yin and yang, and choosing your lab OS
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Red and blue, and choosing your lab OS
+
+Previous: [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / Next: [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the foundations pages. Read it after [Threats in plain words](Threats-in-Plain-Words) and before you touch any security tool: it says how to think about attack and defense as one subject, what you must have in writing before you test anything, and how to set up a lab computer you can break without breaking anything else. It is lesson 1 of 2. Next: [Threat frameworks: STRIDE, ATT&CK and ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS).
 
 Lesson 2 is [Security tools basics: Nmap, OpenVAS, Burp and Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit). It is written alongside this lesson, so that link may not resolve until lesson 2 merges.
@@ -579,3 +585,24 @@ Retrieved 2026-10-22 with read-only requests, unless stated.
 Not verified, plainly: any law beyond the two sections named, the Education edition of Windows, anything about macOS, anything about wireless adapters in a VM, and every Windows or VirtualBox step.
 
 Next: [Threat frameworks: STRIDE, ATT&CK and ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS), then come back for lesson 2 when it merges.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Red and blue, and choosing your lab OS
+
+Previous: [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / Next: [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / [The terminal and your first script](Terminal-and-Your-First-Script) / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / **Red and blue, and choosing your lab OS** / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics) / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / [Hashing, encryption and keys](Hashing-Encryption-and-Keys) / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline)
+- [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models)
+- [Linux for enterprise beginners](Linux-for-Enterprise-Beginners)
+- [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+<!-- END GENERATED PAGE NAV bottom -->

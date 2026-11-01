@@ -6,6 +6,12 @@
 
 > Want to build and destroy a stack of your own first, in your own account, before reading how this project runs its stacks? [Spacelift from zero](Spacelift-From-Zero) is a hands-on side page for that.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Spacelift
+
+Previous: [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / Next: [Doppler and secrets](Doppler-and-Secrets)
+<!-- END GENERATED PAGE NAV top -->
+
 Spacelift is where `tofu plan` and `tofu apply` actually run. It holds the state, waits for a human to approve every apply, and is the reason nothing ever applies from a laptop or from GitHub Actions.
 
 ## The run lifecycle
@@ -176,3 +182,20 @@ When AWS, Azure or GCP stacks are added, each cloud gets its own Doppler config 
 Full step-by-step for secrets is on [Doppler and secrets](Doppler-and-Secrets) and in [docs/spacelift-secrets.md](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md).
 
 Next: [Doppler and secrets](Doppler-and-Secrets), step 17 of the core path on the [Reading order](Reading-Order) page.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Spacelift
+
+Previous: [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / Next: [Doppler and secrets](Doppler-and-Secrets)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / **Spacelift** / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Droplet hardening](Droplet-Hardening)
+- [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+- [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
+- [Threat model](Threat-Model)
+<!-- END GENERATED PAGE NAV bottom -->

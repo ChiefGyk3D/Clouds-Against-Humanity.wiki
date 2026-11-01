@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Enterprise identity and secrets at scale
+
+Previous: [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / Next: [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation)
+<!-- END GENERATED PAGE NAV top -->
+
 **Prerequisites:** [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics), [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC) (if SSO, SAML or OIDC are only words to you), [Doppler and secrets](Doppler-and-Secrets) and [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape).
 
 In this project, identity is one administrator and secrets are a handful of tokens that expire every 90 days. In a company, identity is thousands of people, tens of thousands of devices and many more **non-human** identities (services, pipelines, scripts), and the number of secrets grows with the number of systems. The questions are the same four you already know: who is it, can they prove it, what may they do, and what did they do. The rest of this page is how those questions are answered at scale.
@@ -156,3 +162,23 @@ Status is one of: `Verified <date>` (checked against the named source on that da
 | GitHub Actions, GitLab CI, Kubernetes and the major clouds can issue OIDC tokens | General knowledge | not checked here, except where Doppler's page lists them |
 
 Next: [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next). Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Enterprise identity and secrets at scale
+
+Previous: [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / Next: [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation)
+
+In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 31 pages
+
+- Stage guides and design: [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / [Teardown checklist](Teardown-Checklist) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / [Why I picked these tools](Why-I-Picked-These-Tools) / [From commit to pipeline](From-Commit-to-Pipeline) / [Trace one change end to end](Trace-One-Change-End-to-End)
+- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
+- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / **Enterprise identity and secrets at scale** / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
+- Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
+
+Related pages:
+
+- [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences)
+- [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
+- [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud)
+- [How this project is planned](How-This-Project-Is-Planned)
+<!-- END GENERATED PAGE NAV bottom -->

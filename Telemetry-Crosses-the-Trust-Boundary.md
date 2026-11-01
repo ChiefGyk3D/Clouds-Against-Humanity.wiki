@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Telemetry crosses the trust boundary
+
+Previous: [Multiple sites and identity](Multiple-Sites-and-Identity) / Next: [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator)
+<!-- END GENERATED PAGE NAV top -->
+
 **Prerequisites:** [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why), [Twingate](Twingate) (and, for the service accounts and keys this page mentions, [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)), [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) and the [Threat model](Threat-Model).
 
 The repository's central promise is that nothing on the cloud side listens to the Internet. Telemetry needs data to move between the cloud and the home SIEM. This page is about how that happens without breaking the promise, and about the places where it still costs something.
@@ -148,3 +154,22 @@ The worked [Threat model](Threat-Model) has fourteen entries, T1 to T14. Several
 - Take any one of the four boundaries in the design's table and write the sentence that begins "If this control fails, then...".
 
 Next: [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator). Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Telemetry crosses the trust boundary
+
+Previous: [Multiple sites and identity](Multiple-Sites-and-Identity) / Next: [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) / [Multiple sites and identity](Multiple-Sites-and-Identity) / **Telemetry crosses the trust boundary** / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why)
+- [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page)
+- [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines)
+- [Grafana dashboards](Grafana-Dashboards)
+<!-- END GENERATED PAGE NAV bottom -->

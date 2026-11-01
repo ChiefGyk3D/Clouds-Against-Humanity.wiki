@@ -2,6 +2,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Networking basics
+
+Previous: [What is the cloud](What-Is-the-Cloud) / Next: [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 2 of 8. Previous: [What is the cloud](What-Is-the-Cloud). Next: [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics).
 
 This page covers exactly the networking you need to understand this repository: addresses, ports, what "listening" means, what a firewall does, and why a machine can have a public address and still be unreachable. It is not a networking course. It is the minimum, explained properly.
@@ -126,3 +132,20 @@ Two things about VPCs that surprise people:
 - For the full exercise set, including a free lab where you build a router, a port forward and a default-deny firewall and then break it, see [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand).
 
 Next: [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Networking basics
+
+Previous: [What is the cloud](What-Is-the-Cloud) / Next: [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / **Networking basics** / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Start here if you are new](Start-Here-If-You-Are-New)
+- [Infrastructure as code](What-Is-Infrastructure-as-Code)
+- [Git and pull requests](Git-GitHub-and-Pull-Requests)
+- [Containers and Docker (optional)](Containers-and-Docker-Basics)
+<!-- END GENERATED PAGE NAV bottom -->

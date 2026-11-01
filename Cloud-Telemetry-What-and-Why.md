@@ -2,6 +2,12 @@
 
 > **Unverified draft: the stage 2 telemetry pieces this page describes are built and merged (opt-in node exporter, Wazuh agent with auditd, metrics firewall rules, Grafana dashboards), but none of it has been applied or run against real infrastructure, and nothing has been measured.** Sources: the [stage 2 logging design](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/superpowers/specs/2026-10-11-stage-2-logging-design.md) (2026-10-11) and the [settings and mini SOC design](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/superpowers/specs/2026-10-16-stage2-settings-and-mini-soc-design.md) (2026-10-16). Nothing on this page describes something running. Where a vendor fact was not checked, the page says so.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Cloud telemetry: what and why
+
+Previous: [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / Next: [Multiple sites and identity](Multiple-Sites-and-Identity)
+<!-- END GENERATED PAGE NAV top -->
+
 **Prerequisites:** [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) (the four jobs: collect, store, detect, respond) and [Networking basics for this project](Networking-Basics-for-This-Project).
 
 This is the first of five pages that take one question as far as it will go: **how does a cloud machine tell you what it is doing, and what does that cost you?** This page gives the vocabulary and the reason telemetry is a security decision. The later pages take it across a trust boundary, give each site an identity, teach you to read the result, and then ask you to build a small version yourself.
@@ -91,3 +97,22 @@ Write your answers before opening the reference.
 Next: [Multiple sites and identity](Multiple-Sites-and-Identity). Back to the [Reading order](Reading-Order).
 
 Where this is built: the [stage 2 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/02-telemetry.md) describes the telemetry stack and the opt-in exporter and agent on the connectors (everything off by default, nothing applied).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Cloud telemetry: what and why
+
+Previous: [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / Next: [Multiple sites and identity](Multiple-Sites-and-Identity)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / **Cloud telemetry: what and why** / [Multiple sites and identity](Multiple-Sites-and-Identity) / [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape)
+- [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary)
+- [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics)
+- [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator)
+<!-- END GENERATED PAGE NAV bottom -->

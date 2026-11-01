@@ -4,6 +4,10 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Security tools and threat modeling](Contents#security-tools-and-threat-modeling) > Threat model exercise
+<!-- END GENERATED PAGE NAV top -->
+
 Reading a threat model teaches you what its author thought of. Building one teaches you how to think of things. This page walks you through making your own for this repository, then asks three "what if" questions and has you commit to an answer before you look at ours.
 
 The format is the one from the other exercise pages: **predict, then check**. Write your answer down first. If your answer differs from the reference one, that gap is the lesson, and sometimes it means your answer was better, in which case say so in a pull request.
@@ -221,3 +225,18 @@ A threat model that does not say what it left out is selling comfort. This one, 
 - Re-do scenario 2 for `cah-00-foundation`. What changes about the answer to "what does the run hold", and what does not?
 
 Next: [Threat Dragon exercise: trust boundaries](Threat-Dragon-Exercise), which draws the same system as a diagram. Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Security tools and threat modeling](Contents#security-tools-and-threat-modeling) > Threat model exercise
+
+In this group: [Security tools and threat modeling](Contents#security-tools-and-threat-modeling), 6 pages
+
+- [Threats in plain words](Threats-in-Plain-Words) / [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit) / [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection) / **Threat model exercise** / [Threat Dragon exercise](Threat-Dragon-Exercise) / [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+
+Related pages:
+
+- [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection)
+- [Threat Dragon exercise](Threat-Dragon-Exercise)
+- [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit)
+- [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+<!-- END GENERATED PAGE NAV bottom -->

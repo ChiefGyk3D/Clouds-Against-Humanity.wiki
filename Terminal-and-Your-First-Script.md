@@ -1,5 +1,11 @@
 # The terminal and your first script
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > The terminal and your first script
+
+Previous: [Git from zero](Git-From-Zero) / Next: [Linux for enterprise beginners](Linux-for-Enterprise-Beginners)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the start-from-zero pages. Read it after [Git from zero](Git-From-Zero) (which opens a terminal for the first time) and before the commands on [Droplet hardening](Droplet-Hardening) and [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) start to look like another language. It pairs with [Linux for enterprise beginners](Linux-for-Enterprise-Beginners), which starts where this one ends. Next: [Linux for enterprise beginners](Linux-for-Enterprise-Beginners).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -715,3 +721,24 @@ Read [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) for packag
 | `Get-NetTCPConnection -State Listen` behavior, execution policy advice, `-WhatIf` | Microsoft documentation | not read | est. |
 | The `CI green` description and the gate habit | [CI, tests and the cost gate](CI-Tests-and-Cost-Gate), `scripts/ci_cost_gate.sh` in this repository | 2026-10-21 | Read |
 | Cost of everything on this page | None of it spends money | n/a | $0 |
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > The terminal and your first script
+
+Previous: [Git from zero](Git-From-Zero) / Next: [Linux for enterprise beginners](Linux-for-Enterprise-Beginners)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / **The terminal and your first script** / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics) / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / [Hashing, encryption and keys](Hashing-Encryption-and-Keys) / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline)
+- [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates)
+- [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS)
+- [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options)
+<!-- END GENERATED PAGE NAV bottom -->

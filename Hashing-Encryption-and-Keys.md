@@ -1,5 +1,11 @@
 # Hashing, encryption and keys: what each one is for
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Hashing, encryption and keys
+
+Previous: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / Next: [Secrets from day one](Secrets-From-Day-One)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the start-from-zero pages. Read it before [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics) if "hashed", "encrypted", "signed" and "key" all sound like the same thing, or at any point you meet them and want them told apart. When you want the next layer (how symmetric and asymmetric encryption combine, certificates and PKI, data at rest versus in transit, key custody, and what NIST recommends now), read [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys). Next: [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -493,3 +499,24 @@ Read 2026-10-21 with read-only requests, or run locally as stated. "Not read" is
 | Exercises 1 to 7 in Bash: outputs described | Run on Linux, OpenSSL 3.5.7, OpenSSH 10.3, Python 3.13, Git 2.47.3 | Run 2026-10-21 |
 
 Next: [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics), step 4 of the core path on the [Reading order](Reading-Order) page.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Hashing, encryption and keys
+
+Previous: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / Next: [Secrets from day one](Secrets-From-Day-One)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / [The terminal and your first script](Terminal-and-Your-First-Script) / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics) / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / **Hashing, encryption and keys** / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics)
+- [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL)
+<!-- END GENERATED PAGE NAV bottom -->

@@ -2,6 +2,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Identity, secrets, zero trust
+
+Previous: [Networking basics](Networking-Basics-for-This-Project) / Next: [Infrastructure as code](What-Is-Infrastructure-as-Code)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 3 of 8. Previous: [Networking basics](Networking-Basics-for-This-Project). Next: [What is infrastructure as code](What-Is-Infrastructure-as-Code).
 
 Most real-world breaches are not clever. Someone found a password, a token or a key that should have been private, and used it. This page is about what those things are, why they leak, and the handful of habits that stop them leaking. It ends with what "zero trust" means once you take the marketing off.
@@ -120,3 +126,20 @@ One honest note: zero trust shifts trust, it does not remove it. This project tr
 - Set up the habits this page describes in order, with a scanner and a leak drill to practice on: [Secrets from day one](Secrets-From-Day-One).
 
 Next: [What is infrastructure as code](What-Is-Infrastructure-as-Code).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Identity, secrets, zero trust
+
+Previous: [Networking basics](Networking-Basics-for-This-Project) / Next: [Infrastructure as code](What-Is-Infrastructure-as-Code)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / **Identity, secrets, zero trust** / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [What is the cloud](What-Is-the-Cloud)
+- [Git and pull requests](Git-GitHub-and-Pull-Requests)
+- [Start here if you are new](Start-Here-If-You-Are-New)
+- [Containers and Docker (optional)](Containers-and-Docker-Basics)
+<!-- END GENERATED PAGE NAV bottom -->

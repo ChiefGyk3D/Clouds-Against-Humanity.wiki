@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Lessons learned
+
+Previous: [Threat model](Threat-Model) / Next: [Roadmap](Roadmap)
+<!-- END GENERATED PAGE NAV top -->
+
 Things that broke during the build (and a few traps the guides warn about), what was really going on, and what fixed it. These are the parts most tutorials leave out, and the parts most likely to save you an evening.
 
 ## 1. `curl | bash` reported success and installed nothing useful
@@ -111,3 +117,20 @@ The DigitalOcean account was rebuilt and everything was redeployed. Four things 
 - When a fix is a job every similar repository would need, put it in the shared library first. A copy in one repository is a copy that drifts.
 
 Next: [Roadmap](Roadmap), step 21 of the core path on the [Reading order](Reading-Order) page.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Lessons learned
+
+Previous: [Threat model](Threat-Model) / Next: [Roadmap](Roadmap)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / **Lessons learned** / [Roadmap](Roadmap)
+
+Related pages:
+
+- [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+- [Doppler and secrets](Doppler-and-Secrets)
+- [Spacelift](Spacelift)
+- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
+<!-- END GENERATED PAGE NAV bottom -->

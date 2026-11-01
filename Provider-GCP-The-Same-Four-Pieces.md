@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > GCP: the same four pieces
+
+Previous: [GCP: account preparation](Provider-GCP-Account-Preparation) / Next: [GCP: where the money goes](Provider-GCP-Cost-Lesson)
+<!-- END GENERATED PAGE NAV top -->
+
 Read [Why the clouds differ](Why-the-Clouds-Differ) and [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) first. This page walks the four pieces that this project builds on DigitalOcean (a private network, a firewall, a machine, an identity for the machine), points at the DigitalOcean file where each lives, and says what you would build on GCP instead and why it is not a one-line rename.
 
 The method is the exercise: for each piece, **read the DigitalOcean file, predict the GCP resources, then check your list against the reference at the bottom of the piece.**
@@ -105,3 +111,23 @@ On DigitalOcean, `stacks/00-foundation` and `stacks/10-access` are two layers. T
 - Find the place on the instance where the external IP is set. What do you have to change to remove it, and what would then stop working?
 
 Next: [the GCP cost lesson](Provider-GCP-Cost-Lesson).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > GCP: the same four pieces
+
+Previous: [GCP: account preparation](Provider-GCP-Account-Preparation) / Next: [GCP: where the money goes](Provider-GCP-Cost-Lesson)
+
+In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 31 pages
+
+- Stage guides and design: [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / [Teardown checklist](Teardown-Checklist) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / [Why I picked these tools](Why-I-Picked-These-Tools) / [From commit to pipeline](From-Commit-to-Pipeline) / [Trace one change end to end](Trace-One-Change-End-to-End)
+- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / **GCP: the same four pieces** / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
+- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
+- Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
+
+Related pages:
+
+- [Azure: where the money goes](Provider-Azure-Cost-Lesson)
+- [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces)
+- [Azure: account preparation](Provider-Azure-Account-Preparation)
+- [AWS: where the money goes](Provider-AWS-Cost-Lesson)
+<!-- END GENERATED PAGE NAV bottom -->

@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > OpenTofu, stacks and modules
+
+Previous: [Droplet hardening](Droplet-Hardening) / Next: [Spacelift](Spacelift)
+<!-- END GENERATED PAGE NAV top -->
+
 Every resource in this project is declared in OpenTofu and nothing is clicked together in a console (the account hardening checklist in stage 0 is the one deliberate exception, because it has to happen before any automation has credentials).
 
 ## Why OpenTofu and not Terraform
@@ -97,3 +103,20 @@ Repeat for `modules/vpc`, `modules/twingate-bootstrap`, `modules/twingate-connec
 You may see "deprecated source" warnings from `tofu test` about `access_group` on `twingate_resource`. The block itself is not deprecated; the provider deprecates two attributes nested inside it, which this repository does not set, and the warning appears where a test reads the whole block. Nothing needs replacing. The provider is pinned to `~> 5.0` (issue #93); the breaking changes in 4.x and 5.x do not touch any resource this repository uses. The stacks are locked and nothing has been applied with the new provider: in the first tracked plan, expect no changes to the Twingate resources beyond provider schema refresh, and treat any create, replace or destroy as a stop-and-read.
 
 Next: [Spacelift](Spacelift), step 16 of the core path on the [Reading order](Reading-Order) page. The [Terraform reference](Terraform-Reference) is the line-by-line lookup page; it is optional on the core path.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > OpenTofu, stacks and modules
+
+Previous: [Droplet hardening](Droplet-Hardening) / Next: [Spacelift](Spacelift)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / **OpenTofu, stacks and modules** / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
+- [Doppler and secrets](Doppler-and-Secrets)
+- [Twingate](Twingate)
+- [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+<!-- END GENERATED PAGE NAV bottom -->

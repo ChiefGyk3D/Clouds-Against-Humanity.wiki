@@ -2,6 +2,12 @@
 
 > Before this page: [Lessons learned](Lessons-Learned) tells the stories behind many of these rows, and [Spacelift](Spacelift) and [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) explain the machinery that prints the messages.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Reference](Contents#reference) > Troubleshooting index
+
+Previous: [Terraform reference](Terraform-Reference)
+<!-- END GENERATED PAGE NAV top -->
+
 This page is a lookup table: you see something wrong, you find the row that matches, and the last column says where the fix is written down. Every row comes from something documented in this repository, either a failure that happened during the build or one of the [labs](Labs-Break-It-on-Purpose) that breaks things on purpose. Nothing here is a general guess about how these tools can fail. If your symptom is not in the table, that is a gap worth an issue.
 
 Two habits that make the table faster to use:
@@ -162,3 +168,18 @@ Do this before you need the table.
 If your prediction named the wrong rule or the wrong total, write one sentence on what you assumed. The [labs](Labs-Break-It-on-Purpose) do the same for the firewall, the VPC range, the push policy and the secrets hook.
 
 Back to [Lessons learned](Lessons-Learned), the [Glossary](Glossary) or the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Reference](Contents#reference) > Troubleshooting index
+
+Previous: [Terraform reference](Terraform-Reference)
+
+In this group: [Reference](Contents#reference), 4 pages
+
+- [Glossary](Glossary) / [Settings reference](Settings-Reference) / [Terraform reference](Terraform-Reference) / **Troubleshooting index**
+
+Related pages:
+
+- [Settings reference](Settings-Reference)
+- [Glossary](Glossary)
+<!-- END GENERATED PAGE NAV bottom -->

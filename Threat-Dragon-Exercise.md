@@ -4,6 +4,10 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Security tools and threat modeling](Contents#security-tools-and-threat-modeling) > Threat Dragon exercise
+<!-- END GENERATED PAGE NAV top -->
+
 A threat model written as prose hides what a diagram shows at once: which arrows cross a line. [OWASP Threat Dragon](https://owasp.org/www-project-threat-dragon/) is a free, open-source tool for drawing a data flow diagram, marking trust boundaries on it, and attaching threats to the elements. This page gives you a finished model of this repository's pipeline and a set of steps that make you draw, predict and then check.
 
 The format is the one from the other exercise pages: **predict, then check**. Write your answer down first. The gap between your answer and the reference answer is the lesson.
@@ -215,3 +219,18 @@ A model also gets stale. The file in this repository has no way to notice that a
 - Open the ATT&CK model and the STRIDE model side by side and pick one threat. Which of the two helps you decide where to put a detection, and which helps you decide how to change the design? Then read [Threat frameworks](Threat-Frameworks-STRIDE-ATTACK-ATLAS) for the third view, the AI tools around this repository.
 
 Next: [Threat frameworks: STRIDE, ATT&CK and ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS) for the same pipeline through two more frameworks, then [Troubleshooting index](Troubleshooting-Index) for symptoms and fixes, or the detection track, which starts at [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape). Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Security tools and threat modeling](Contents#security-tools-and-threat-modeling) > Threat Dragon exercise
+
+In this group: [Security tools and threat modeling](Contents#security-tools-and-threat-modeling), 6 pages
+
+- [Threats in plain words](Threats-in-Plain-Words) / [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit) / [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection) / [Threat model exercise](Threat-Model-Exercise) / **Threat Dragon exercise** / [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+
+Related pages:
+
+- [Threat model exercise](Threat-Model-Exercise)
+- [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+- [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection)
+- [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit)
+<!-- END GENERATED PAGE NAV bottom -->

@@ -2,6 +2,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Fork, private stacks, the pipeline
+
+Next: [Labs: break it on purpose](Labs-Break-It-on-Purpose)
+<!-- END GENERATED PAGE NAV top -->
+
 Build track, step 1. Prerequisites: the eight primers and the core path through [CI, tests and the cost gate](CI-Tests-and-Cost-Gate), because this page leans on [Spacelift](Spacelift) and [Doppler](Doppler-and-Secrets). Next: [Labs: break it on purpose](Labs-Break-It-on-Purpose).
 
 > Before this page: [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests) explains what a pull request and a CI check are. This page assumes you have read it, and that you have skimmed [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules).
@@ -288,3 +294,23 @@ Writing your own answers into your private repository, next to the code, is the 
 - Write down, in your private repository, three settings from the table that you changed and one sentence each on why. A year from now that file is the answer to "why is it like this?".
 
 Next: [Labs: break it on purpose](Labs-Break-It-on-Purpose), step 2 of the build track on the [Reading order](Reading-Order) page. The plan for other clouds is tracked in [issue #22](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/issues/22); those pages start at [Why the clouds differ](Why-the-Clouds-Differ) (unverified drafts).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Fork, private stacks, the pipeline
+
+Next: [Labs: break it on purpose](Labs-Break-It-on-Purpose)
+
+In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 31 pages
+
+- Stage guides and design: **Fork, private stacks, the pipeline** / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / [Teardown checklist](Teardown-Checklist) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / [Why I picked these tools](Why-I-Picked-These-Tools) / [From commit to pipeline](From-Commit-to-Pipeline) / [Trace one change end to end](Trace-One-Change-End-to-End)
+- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
+- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
+- Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
+
+Related pages:
+
+- [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
+- [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets)
+- [Teardown checklist](Teardown-Checklist)
+- [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
+<!-- END GENERATED PAGE NAV bottom -->

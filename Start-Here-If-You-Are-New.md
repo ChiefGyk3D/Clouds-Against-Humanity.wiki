@@ -1,5 +1,11 @@
 # Start here if you are new
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Start here if you are new
+
+Next: [What is the cloud](What-Is-the-Cloud)
+<!-- END GENERATED PAGE NAV top -->
+
 This page is for you if you have a Raspberry Pi or an old PC running a few things at home, you have heard words like "cloud", "Terraform", "zero trust" and "CI" without anyone ever explaining them, and this repository is one of your first looks at how infrastructure is built in a professional setting. Nothing on the start-from-zero pages assumes you have worked in IT. They assume you are curious and can type a command.
 
 The rest of the wiki was written for people who already know the vocabulary. It is still the real documentation of this environment, and you will be able to read it by the time you finish these pages.
@@ -88,3 +94,20 @@ I am not anti AI. [Scrum Around and Find Out](https://github.com/ChiefGyk3D/scru
 If something here is wrong, confusing or does not work on your computer, please tell me: [Give feedback and open an issue](Give-Feedback-and-Open-an-Issue) shows how, and it costs nothing.
 
 Next: [What is the cloud](What-Is-the-Cloud), the first primer. Every path through the wiki is laid out on the [Reading order](Reading-Order) page, and [Contents](Contents) lists every page once, grouped by theme.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Start here if you are new
+
+Next: [What is the cloud](What-Is-the-Cloud)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- **Start here if you are new** / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Networking basics](Networking-Basics-for-This-Project)
+- [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+- [Infrastructure as code](What-Is-Infrastructure-as-Code)
+- [Git and pull requests](Git-GitHub-and-Pull-Requests)
+<!-- END GENERATED PAGE NAV bottom -->

@@ -1,5 +1,11 @@
 # Deception and honeypots: start here
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Deception and honeypots: start here
+
+Previous: [DMZ hardening checklist](DMZ-Hardening-Checklist) / Next: [What deception is](Deception-and-Honeypots-What-Deception-Is)
+<!-- END GENERATED PAGE NAV top -->
+
 The hub for a small track of lessons on **deception**: planting things that nobody legitimate should touch, and watching them. A foundations side page to [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape); read that page first. This hub covers **track 1**, which needs no honeypot and no server; **track 2**, three lessons on a cloud honeypot you run in your own account (the theory is free; the hands-on lesson uses your provider bill); and **track 3**, the path for your own hardware, two more pages: [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) and [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home). The [last section](#tracks-2-and-3-what-they-will-need) lists lessons 7 to 11 in order and says what each track needs. Next: [What deception is](Deception-and-Honeypots-What-Deception-Is), lessons 1 and 2.
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -80,3 +86,22 @@ Retrieved 2026-10-21 unless stated.
 Not verified, plainly: everything in track 3 beyond what the plan and the design say; every cloud and Cowrie step in track 2 (see its pages); any prices other than the ones read.
 
 Next: [What deception is](Deception-and-Honeypots-What-Deception-Is), lessons 1 and 2. Or return to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Deception and honeypots: start here
+
+Previous: [DMZ hardening checklist](DMZ-Hardening-Checklist) / Next: [What deception is](Deception-and-Honeypots-What-Deception-Is)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: **Deception and honeypots: start here** / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) / [Multiple sites and identity](Multiple-Sites-and-Identity) / [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [Deception safety and law](Deception-and-Honeypots-Safety-and-Law)
+- [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary)
+- [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host)
+- [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM)
+<!-- END GENERATED PAGE NAV bottom -->

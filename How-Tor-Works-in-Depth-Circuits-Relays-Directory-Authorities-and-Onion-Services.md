@@ -1,5 +1,11 @@
 # How Tor works in depth: circuits, relays, directory authorities and onion services
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > How Tor works in depth
+
+Previous: [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / Next: [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database)
+<!-- END GENERATED PAGE NAV top -->
+
 Page 2 of a seven-page series on Tor, I2P and VPNs. Read it when the short version in [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) ("a few relays, layers of encryption") is not enough, and you want to see how a circuit is really built, why there are three hops, who decides which relays exist, what a bridge is, how an onion service meets its visitor without either side learning the other's address, and where the known weaknesses are. The overview lesson explains who uses these networks and why; this page does not repeat it. It explains the machinery, with diagrams, then says plainly what the machinery does and does not protect.
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -403,3 +409,25 @@ Every row carries a status: **Read** means the sentence is on the page named, re
 | 9,220 relays and 2,476 bridges on 2026-10-29; relays about 8,900 to 9,500 over 2026-10-01 to 2026-10-29 | Tor Metrics, [network size data](https://metrics.torproject.org/networksize.csv?start=2026-10-01&end=2026-10-31) | Read 2026-11-01 |
 | Tor Browser framing as the weak link; the series message (no silver bullet; privacy, security and anonymity are different questions) | The maintainer's framing in issues 382 and 386 | Read in the issue; a framing, not measured (**est.**) |
 | Laws on using Tor differ by place | General knowledge | General knowledge; no country checked |
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency) > How Tor works in depth
+
+Previous: [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / Next: [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database)
+
+In this track: [Track 3: Privacy, anonymity and cryptocurrency](Contents#track-3-privacy-anonymity-and-cryptocurrency), 15 pages
+
+- Cryptography and privacy: [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys) / [Privacy, security and anonymity](Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet) / [Privacy versus security](Privacy-vs-Security-Blinds-and-Locks-Physical-Security-and-Monero)
+- Tor, I2P, VPN and browsing: [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths) / [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves) / **How Tor works in depth** / [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database) / [The browsing setups compared](The-Browsing-Setups-Compared-Tor-Browser-Brave-Whonix-Tails-and-Qubes-with-Whonix) / [The darknet landscape: markets, OPSEC and layering](The-Darknet-Landscape-Markets-OPSEC-Clearnet-and-Layering-Tor-I2P-and-VPN)
+- Cryptocurrency: [Blockchain fundamentals](Blockchain-Fundamentals-Hashes-Blocks-Nodes-Consensus-and-Forks) / [How Bitcoin works](How-Bitcoin-Works-Keys-UTXOs-Mining-and-Why-It-Is-Pseudonymous-and-Traceable) / [How Monero works](How-Monero-Works-Compared-with-Bitcoin-and-Ethereum-DeFi-Mixers-Swaps-and-Ransomware) / [Wallets and key custody](Wallets-and-Key-Custody-Hot-and-Cold-Hardware-Wallets-Recovery-Shamir-and-Multisig) / [Running Monero properly](Running-Monero-Properly-Hardware-Wallet-Qubes-and-Whonix-Offline-Wallet-and-PiNodeXMR)
+- Radio and off-grid: [Radio and off-grid communication](Radio-Off-Grid-Communication-LoRa-Meshtastic-Reticulum-Ham-and-SIGINT)
+
+Related pages:
+
+- [Tor, I2P and the darknet without the myths](Tor-I2P-and-the-Darknet-Without-the-Myths)
+- [The browsing setups compared](The-Browsing-Setups-Compared-Tor-Browser-Brave-Whonix-Tails-and-Qubes-with-Whonix)
+- [How I2P works](How-I2P-Works-Tunnels-Garlic-Routing-and-the-Network-Database)
+- [How a VPN works](How-a-VPN-Works-Tunnels-What-It-Hides-What-It-Does-Not-and-What-an-Audit-Proves)
+- [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys)
+- [Privacy versus security](Privacy-vs-Security-Blinds-and-Locks-Physical-Security-and-Monero)
+<!-- END GENERATED PAGE NAV bottom -->

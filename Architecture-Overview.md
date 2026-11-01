@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Architecture overview
+
+Previous: [Enterprise habits](Enterprise-Engineering-Habits) / Next: [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+<!-- END GENERATED PAGE NAV top -->
+
 There are two planes here, and keeping them separate in your head makes everything else easier.
 
 - **The data plane** is how a person (or later, a service) reaches a host. It runs through Twingate.
@@ -199,3 +205,20 @@ Stage 2 (logs and metrics home) is not in the diagrams above because none of it 
 Modules are reusable building blocks; stacks are what actually gets applied. More on that split on [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules).
 
 Next: [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN), step 11 of the core path on the [Reading order](Reading-Order) page.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Architecture overview
+
+Previous: [Enterprise habits](Enterprise-Engineering-Habits) / Next: [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / **Architecture overview** / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [How money works](How-Money-Works-in-the-Cloud)
+- [Twingate](Twingate)
+- [Containers and Docker (optional)](Containers-and-Docker-Basics)
+- [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls)
+<!-- END GENERATED PAGE NAV bottom -->

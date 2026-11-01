@@ -1,5 +1,11 @@
 # How money works in the cloud
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > How money works
+
+Previous: [Containers and Docker (optional)](Containers-and-Docker-Basics) / Next: [Enterprise habits](Enterprise-Engineering-Habits)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 7 of 8. Previous: [Containers and Docker basics](Containers-and-Docker-Basics). Next: [Enterprise engineering habits](Enterprise-Engineering-Habits).
 
 A Pi costs what it cost once, plus a little electricity. The cloud bills you for everything that exists, for as long as it exists, and sends the invoice at the end of the month. Most learners' first cloud mistake is not a security hole; it is a $40 surprise from something they forgot to delete. This page is how to not do that, and how this project turned its bill into a number that gets reviewed like code.
@@ -99,3 +105,20 @@ Two more kinds of cost that do not appear on an invoice:
 - If you already have a cloud account, open its billing page right now and name every line.
 
 Next: [Enterprise engineering habits](Enterprise-Engineering-Habits).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > How money works
+
+Previous: [Containers and Docker (optional)](Containers-and-Docker-Basics) / Next: [Enterprise habits](Enterprise-Engineering-Habits)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / **How money works** / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Git and pull requests](Git-GitHub-and-Pull-Requests)
+- [Architecture overview](Architecture-Overview)
+- [Infrastructure as code](What-Is-Infrastructure-as-Code)
+- [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+<!-- END GENERATED PAGE NAV bottom -->

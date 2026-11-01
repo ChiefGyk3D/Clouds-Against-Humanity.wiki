@@ -1,5 +1,11 @@
 # File integrity and alerting: Tripwire, AIDE, Wazuh FIM, auditd, fail2ban and friends
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > File integrity and alerting
+
+Previous: [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / Next: [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
+<!-- END GENERATED PAGE NAV top -->
+
 Lesson D3 of the network and host defense track, and a foundations side page to [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) and [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape). Read it after those two, and after [Hashing, encryption and keys](Hashing-Encryption-and-Keys) if "hash" and "signature" are still blurry.
 
 The track has four lessons. D1 is [Packet filters compared: iptables, nftables, UFW and pf](Packet-Filters-Compared-iptables-nftables-ufw-pf), D2 is [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata), this is D3, and D4 is [Rate limiting at every layer](Rate-Limiting-at-Every-Layer). Those three pages were written at the same time as this one, so their links may not resolve until they merge.
@@ -853,3 +859,22 @@ All read-only requests; retrieved 2026-10-22. "Observed" means the author ran it
 Not verified, plainly: every PowerShell script and command; anything on Windows or macOS; AIDE, Tripwire Open Source, Wazuh, auditd, osquery and fail2ban (none run, because none was installed and no `sudo` was used); the commercial Tripwire products (pages refused); the Wazuh defaults on a live agent; whether the `-a` rules shown load unchanged on your audit version; the AIDE configuration in Exercise 7; the current release number of any tool; and the final names and headings of the three sibling lessons (written at the same time).
 
 Next: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here), where the file you watch is a decoy and any touch is the alert.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > File integrity and alerting
+
+Previous: [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / Next: [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / **File integrity and alerting** / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) / [Multiple sites and identity](Multiple-Sites-and-Identity) / [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf)
+- [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach)
+- [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure)
+- [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer)
+<!-- END GENERATED PAGE NAV bottom -->

@@ -6,6 +6,12 @@
 
 > New to environment variables or shell scripts? [The terminal and your first script](Terminal-and-Your-First-Script) explains both.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Doppler and secrets
+
+Previous: [Spacelift](Spacelift) / Next: [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+<!-- END GENERATED PAGE NAV top -->
+
 The rule is simple: **nothing in this repository is a credential**, and nothing that identifies the operator's account is in a file either. Every real value lives in Doppler. This page explains where each one lives, how it reaches a run, and how to rotate it.
 
 ## Who holds what
@@ -105,3 +111,20 @@ The full operator guide, including adding secrets and upgrading the pinned CLI, 
 The habits around this page, meaning a password manager first, the `.env` rules, secret scanning and a leak drill you can run, are in the side page [Secrets from day one](Secrets-From-Day-One).
 
 Next: [CI, tests and the cost gate](CI-Tests-and-Cost-Gate), step 18 of the core path on the [Reading order](Reading-Order) page.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Doppler and secrets
+
+Previous: [Spacelift](Spacelift) / Next: [CI, tests and the cost gate](CI-Tests-and-Cost-Gate)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / **Doppler and secrets** / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
+- [Threat model](Threat-Model)
+- [Droplet hardening](Droplet-Hardening)
+- [Lessons learned](Lessons-Learned)
+<!-- END GENERATED PAGE NAV bottom -->

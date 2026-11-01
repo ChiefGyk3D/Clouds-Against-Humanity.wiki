@@ -1,5 +1,11 @@
 # Git, GitHub and pull requests
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Git and pull requests
+
+Previous: [Infrastructure as code](What-Is-Infrastructure-as-Code) / Next: [Containers and Docker (optional)](Containers-and-Docker-Basics)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 5 of 8. If git, a terminal or GitHub Desktop are new to you, do [Git from zero: your first change](Git-From-Zero) first. Previous: [What is infrastructure as code](What-Is-Infrastructure-as-Code). Next: [Containers and Docker basics](Containers-and-Docker-Basics).
 
 Infrastructure as code only works if the code is kept somewhere with history, review and automatic checks. That place is git, and in this project it is GitHub. This page is the minimum you need to follow how a change travels from an idea to a running droplet, and to send a correction to this wiki yourself.
@@ -119,3 +125,20 @@ Two rules from the project's own guidelines: never include anything that identif
 - Find a typo on any page of this wiki and send a pull request to fix it. The first one is the hardest; after that it is a habit.
 
 Next: [Containers and Docker basics](Containers-and-Docker-Basics).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Git and pull requests
+
+Previous: [Infrastructure as code](What-Is-Infrastructure-as-Code) / Next: [Containers and Docker (optional)](Containers-and-Docker-Basics)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / **Git and pull requests** / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+- [How money works](How-Money-Works-in-the-Cloud)
+- [Networking basics](Networking-Basics-for-This-Project)
+- [Enterprise habits](Enterprise-Engineering-Habits)
+<!-- END GENERATED PAGE NAV bottom -->

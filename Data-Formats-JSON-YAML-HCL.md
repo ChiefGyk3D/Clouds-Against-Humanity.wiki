@@ -1,5 +1,11 @@
 # Data formats and config files: JSON, YAML, HCL and the rest
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Data formats: JSON, YAML, HCL
+
+Previous: [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC) / Next: [OpenTofu from zero](OpenTofu-From-Zero)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the start-from-zero pages. Read it after [What is infrastructure as code](What-Is-Infrastructure-as-Code) (core step 5) and before the YAML workflow on [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests) and the `.tf` files on [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) start to look like noise. It does not teach JSON from the ground up: [APIs and tokens from zero](APIs-and-Tokens-From-Zero#json-in-five-minutes) does that in five minutes, and this page builds on it. Next: [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -927,3 +933,24 @@ All read-only requests, retrieved 2026-10-21. The commands were run on the autho
 Not verified, plainly: the whole PowerShell track; macOS and Windows; `yamllint`; `jq` and `xmllint` only on the author's versions; what the shared OpenTofu workflow in `ci.yml` runs; which YAML version GitHub's parser implements.
 
 Next: [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests), where the workflow file you can now read is first introduced, then [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) for the values that never belong in the file. It is a foundations side page on the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Data formats: JSON, YAML, HCL
+
+Previous: [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC) / Next: [OpenTofu from zero](OpenTofu-From-Zero)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / [The terminal and your first script](Terminal-and-Your-First-Script) / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics) / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / [Hashing, encryption and keys](Hashing-Encryption-and-Keys) / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: **Data formats: JSON, YAML, HCL** / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
+- [Spacelift from zero](Spacelift-From-Zero)
+- [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service)
+- [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+<!-- END GENERATED PAGE NAV bottom -->

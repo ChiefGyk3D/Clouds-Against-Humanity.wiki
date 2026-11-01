@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Grafana basics from a blank page
+
+Previous: [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / Next: [Grafana dashboards](Grafana-Dashboards)
+<!-- END GENERATED PAGE NAV top -->
+
 **Prerequisites:** [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) (what a panel hides), [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) (why a one-port path is not read-only) and [Doppler and secrets](Doppler-and-Secrets). To run the exercise you need the [synthetic monitoring lab](Lab-Demo-Monitoring-Stack) up on your own computer. It is free and touches no cloud.
 
 This page extends [Grafana dashboards: the three this repository ships](Grafana-Dashboards). That page tells you what is in the box. This one starts from an empty Grafana and walks the other way: connect something, ask it a question, draw the answer, and decide when it should wake a person.
@@ -254,3 +260,22 @@ All requests were read-only page fetches, retrieved **2026-10-30**. Each page ca
 | Lab facts: provisioned data source `editable: false`, `allowUiUpdates: false`, the alert rules and the `silent-site` and `restore-site` commands | [Lab](Lab-Demo-Monitoring-Stack) and the files under `labs/demo-monitoring/` | Read in the repository; `tests/test_demo_monitoring.py` checks the files |
 
 Next: [Grafana dashboards](Grafana-Dashboards), then the [Roadmap](Roadmap). Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Grafana basics from a blank page
+
+Previous: [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / Next: [Grafana dashboards](Grafana-Dashboards)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) / [Multiple sites and identity](Multiple-Sites-and-Identity) / [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / **Grafana basics from a blank page** / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary)
+- [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack)
+- [Multiple sites and identity](Multiple-Sites-and-Identity)
+- [Build your own mini SOC](Build-Your-Own-Mini-SOC)
+<!-- END GENERATED PAGE NAV bottom -->

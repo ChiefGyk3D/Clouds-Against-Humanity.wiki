@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Environments and promotion
+
+Previous: [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / Next: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero)
+<!-- END GENERATED PAGE NAV top -->
+
 **Prerequisites:** [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests), [Spacelift](Spacelift), [Doppler and secrets](Doppler-and-Secrets) and [CI, tests and the cost gate](CI-Tests-and-Cost-Gate). The exercise needs a copy of the repository, Python and OpenTofu on your own computer. It is free and touches no cloud.
 
 Most people meet the word "environment" as a rule: "never test in production." This page explains the reasons behind the rule, then shows honestly which parts of it this project has, which it plans, and which it does without.
@@ -210,3 +216,24 @@ All entries are repository files read on **2026-10-30**. No vendor page was read
 | Live Spacelift, Doppler and DigitalOcean settings | Not checked in this lesson | Not verified |
 
 Next: [Roadmap](Roadmap). Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Environments and promotion
+
+Previous: [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / Next: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / [The terminal and your first script](Terminal-and-Your-First-Script) / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics) / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / [Hashing, encryption and keys](Hashing-Encryption-and-Keys) / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) / **Environments and promotion**
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [Spacelift from zero](Spacelift-From-Zero)
+- [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
+- [OpenTofu from zero](OpenTofu-From-Zero)
+- [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL)
+<!-- END GENERATED PAGE NAV bottom -->

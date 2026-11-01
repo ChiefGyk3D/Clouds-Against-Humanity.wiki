@@ -1,5 +1,11 @@
 # Build and destroy a bunch: one stack per service
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Build and destroy: one stack per service
+
+Previous: [Spacelift from zero](Spacelift-From-Zero) / Next: [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) (core step 15), and the fourth lesson of a four-lesson infrastructure-as-code track: [OpenTofu from zero](OpenTofu-From-Zero), then [plans, state, drift and recovery](Plans-State-Drift-and-Recovery), then [Spacelift from zero](Spacelift-From-Zero), then this page. It teaches how to split an environment into one stack per service, how to wire the stacks together, and how to build and destroy the whole set without leaving a bill behind.
 
 Next: [Teardown checklist](Teardown-Checklist).
@@ -1232,3 +1238,24 @@ All reads were read-only requests on **2026-10-22** unless a different date is s
 Not verified, plainly: the whole PowerShell track; the cloud path from start to finish (including whether a new droplet is covered by a tag-attached firewall from its first second, and whether the $4 size is offered to your account and region); `--force` on three `doctl` delete commands; which DigitalOcean resource types accept tags; whether an organization-wide tag policy exists on DigitalOcean; whether a Spacelift destroy run is ordered by stack dependencies.
 
 Next: [Teardown checklist](Teardown-Checklist), the project's own version of the destroy order and the proof, with the destroy guard in front of it.
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 1: Foundations](Contents#track-1-foundations) > Build and destroy: one stack per service
+
+Previous: [Spacelift from zero](Spacelift-From-Zero) / Next: [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+
+In this track: [Track 1: Foundations](Contents#track-1-foundations), 28 pages
+
+- OS and Linux, git and the terminal: [Git from zero](Git-From-Zero) / [The terminal and your first script](Terminal-and-Your-First-Script) / [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) / [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline) / [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) / [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) / [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) / [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) / [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- Networking: [How a web request works](How-a-Web-Request-Works) / [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) / [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) / [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics) / [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
+- Identity and secrets: [APIs and tokens from zero](APIs-and-Tokens-From-Zero) / [Hashing, encryption and keys](Hashing-Encryption-and-Keys) / [Secrets from day one](Secrets-From-Day-One) / [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- Infrastructure as code: [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) / [OpenTofu from zero](OpenTofu-From-Zero) / [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) / [Spacelift from zero](Spacelift-From-Zero) / **Build and destroy: one stack per service** / [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production)
+- Web hosting: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) / [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) / [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) / [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+
+Related pages:
+
+- [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery)
+- [OpenTofu from zero](OpenTofu-From-Zero)
+- [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL)
+- [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero)
+<!-- END GENERATED PAGE NAV bottom -->

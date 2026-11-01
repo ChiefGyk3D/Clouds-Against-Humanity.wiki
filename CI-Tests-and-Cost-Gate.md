@@ -6,6 +6,12 @@
 
 > Exit codes, `&&` and pipes are how every check here passes or fails; if they are new, read [The terminal and your first script](Terminal-and-Your-First-Script) first.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > CI, tests and the cost gate
+
+Previous: [Doppler and secrets](Doppler-and-Secrets) / Next: [Threat model](Threat-Model)
+<!-- END GENERATED PAGE NAV top -->
+
 Every pull request runs the same set of checks, and the merge button stays disabled until a single job called `CI green` passes. CI never holds a cloud credential and never applies anything; applying is [Spacelift](Spacelift)'s job.
 
 ## What runs
@@ -185,3 +191,20 @@ opa test .spacelift/policies -v
 `.github/workflows/wiki.yml` calls GYST's `wiki-publish.yml`. On a pull request that touches `docs/wiki/` it runs `scripts/gen-wiki.sh`, which copies the pages and rewrites their links for the flat wiki, so a broken page fails review. On `main` it also publishes: a separate job with `contents: write`, which runs none of this repository's code, replaces every page in the GitHub wiki with the generated set. Nothing is published from a laptop and no personal token is involved. Pictures live in `docs/wiki/images/`; the script copies them flat into the wiki and rewrites `images/NAME.png` links to the raw URL the wiki serves (rules in the [Screenshots policy](Screenshots-Policy)). A page that exists only in the wiki editor is removed on the next publish, which is the point: `docs/wiki/` is the only place a page is written.
 
 Next: [Threat model](Threat-Model), step 19 of the core path on the [Reading order](Reading-Order) page. To follow one real change through every gate, see [Trace one change end to end](Trace-One-Change-End-to-End).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > CI, tests and the cost gate
+
+Previous: [Doppler and secrets](Doppler-and-Secrets) / Next: [Threat model](Threat-Model)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / **CI, tests and the cost gate** / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Spacelift](Spacelift)
+- [Lessons learned](Lessons-Learned)
+- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
+- [Roadmap](Roadmap)
+<!-- END GENERATED PAGE NAV bottom -->

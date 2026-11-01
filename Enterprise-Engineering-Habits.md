@@ -1,5 +1,11 @@
 # Enterprise engineering habits
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Enterprise habits
+
+Previous: [How money works](How-Money-Works-in-the-Cloud) / Next: [Architecture overview](Architecture-Overview)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 8 of 8. Previous: [How money works in the cloud](How-Money-Works-in-the-Cloud). Next: [Architecture overview](Architecture-Overview), step 10 of the core path. The capstone, [Fork, private stacks and the pipeline](Fork-Private-Stacks-and-the-Pipeline), opens the build track and comes after the core path.
 
 Reading this repository for the first time, a reasonable reaction is "this is a lot of ceremony for two $6 machines". Pull requests for a one-person project. A threat model for a hobby. A cost gate for a bill smaller than a streaming subscription. A document about every failure.
@@ -101,3 +107,20 @@ Everything else on this page is those three, applied with more people and more m
 You now have the vocabulary the rest of the wiki assumes. Continue with the core path on the [Reading order](Reading-Order) page. The [Architecture overview](Architecture-Overview) will read as a description of things you understand, and [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) will read as an argument you can evaluate rather than a position you are asked to accept. To practice the habits here as a first-week employee would (a ticket, a change record, a runbook step, a post-mortem, an access request), do [Working in a company](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation). When a word does not land, the [Glossary](Glossary) is there. When you find a page that still assumes too much, that is a pull request waiting to happen, and [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests) says how.
 
 Next: [Architecture overview](Architecture-Overview).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Enterprise habits
+
+Previous: [How money works](How-Money-Works-in-the-Cloud) / Next: [Architecture overview](Architecture-Overview)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / **Enterprise habits** / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Containers and Docker (optional)](Containers-and-Docker-Basics)
+- [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN)
+- [Git and pull requests](Git-GitHub-and-Pull-Requests)
+- [Twingate](Twingate)
+<!-- END GENERATED PAGE NAV bottom -->

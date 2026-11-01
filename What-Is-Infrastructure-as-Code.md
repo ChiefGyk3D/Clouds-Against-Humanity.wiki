@@ -2,6 +2,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Infrastructure as code
+
+Previous: [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / Next: [Git and pull requests](Git-GitHub-and-Pull-Requests)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 4 of 8. Previous: [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics). Next: [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests).
 
 If you have ever rebuilt a Raspberry Pi from scratch and tried to remember every package you installed and every config file you edited, you already understand the problem that infrastructure as code solves.
@@ -149,3 +155,20 @@ tofu -chdir=modules/vpc test
 You should see tests pass, including one that proves a public address range is rejected. Change the range in a test to `8.8.8.0/24`, run again, watch it fail, and you have just experienced what "validation at the edge" means. Then repeat for `modules/firewall` and read `modules/firewall/tests/` to see what a security property looks like when it is written as a test.
 
 Next: [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Infrastructure as code
+
+Previous: [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / Next: [Git and pull requests](Git-GitHub-and-Pull-Requests)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / **Infrastructure as code** / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Networking basics](Networking-Basics-for-This-Project)
+- [Containers and Docker (optional)](Containers-and-Docker-Basics)
+- [What is the cloud](What-Is-the-Cloud)
+- [How money works](How-Money-Works-in-the-Cloud)
+<!-- END GENERATED PAGE NAV bottom -->

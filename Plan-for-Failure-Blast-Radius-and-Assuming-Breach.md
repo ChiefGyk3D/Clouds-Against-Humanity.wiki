@@ -1,5 +1,11 @@
 # Plan for failure: blast radius and assuming breach
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Plan for failure: blast radius and assuming breach
+
+Previous: [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / Next: [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure)
+<!-- END GENERATED PAGE NAV top -->
+
 Side page to the start-from-zero pages. Read it after [Identity, secrets and zero trust basics](Identity-Secrets-and-Zero-Trust-Basics) (core step 4, where least privilege is introduced), or at any point you are about to design, build or review a system and want one question to ask of it. It is about a **mindset**, and then it shows that the mindset is the reason for many choices you have already met in this wiki. It links those pages instead of repeating them. Next: [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline).
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -357,3 +363,22 @@ All entries are about this repository, read on **2026-10-22** in the worktree th
 | "Blast radius" as a term, and "defense in depth" and "assume breach" as definitions | General practice | **est.**, my wording, not a quotation from a standard |
 | Python script output | Exercise 1 | **Observed** 2026-10-22, Python 3.13, Linux |
 | PowerShell script | Exercise 1 | **Not run (est.)** |
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Plan for failure: blast radius and assuming breach
+
+Previous: [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / Next: [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / **Plan for failure: blast radius and assuming breach** / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) / [Multiple sites and identity](Multiple-Sites-and-Identity) / [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh)
+- [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer)
+- [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata)
+- [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet)
+<!-- END GENERATED PAGE NAV bottom -->

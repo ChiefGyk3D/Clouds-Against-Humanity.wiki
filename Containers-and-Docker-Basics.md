@@ -4,6 +4,12 @@
 
 > New to typing commands, pipes or exit codes? Start with [The terminal and your first script](Terminal-and-Your-First-Script). Containers run on a Linux kernel. If distros, package managers or `systemctl` are new, [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) is the side page for them.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Containers and Docker (optional)
+
+Previous: [Git and pull requests](Git-GitHub-and-Pull-Requests) / Next: [How money works](How-Money-Works-in-the-Cloud)
+<!-- END GENERATED PAGE NAV top -->
+
 Start-from-zero page 6 of 8. Previous: [Git, GitHub and pull requests](Git-GitHub-and-Pull-Requests). Next: [How money works in the cloud](How-Money-Works-in-the-Cloud).
 
 If you run Docker on a Pi you already know the commands. This page is about the ideas underneath them, because stage 3 of this project moves Pi-shaped containers to the cloud, and the move exposes assumptions that never mattered at home.
@@ -100,3 +106,20 @@ Nothing yet: stage 3 is designed, not built. The design is in `docs/superpowers/
 - Pick one of your own containers and list the assumptions in the table above that it makes. That list is its "cloud-optimized install".
 
 Next: [How money works in the cloud](How-Money-Works-in-the-Cloud).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Containers and Docker (optional)
+
+Previous: [Git and pull requests](Git-GitHub-and-Pull-Requests) / Next: [How money works](How-Money-Works-in-the-Cloud)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / **Containers and Docker (optional)** / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / [Threat model](Threat-Model) / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Infrastructure as code](What-Is-Infrastructure-as-Code)
+- [Enterprise habits](Enterprise-Engineering-Habits)
+- [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics)
+- [Architecture overview](Architecture-Overview)
+<!-- END GENERATED PAGE NAV bottom -->

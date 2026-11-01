@@ -4,6 +4,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Threat model
+
+Previous: [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / Next: [Lessons learned](Lessons-Learned)
+<!-- END GENERATED PAGE NAV top -->
+
 Security controls only make sense against named threats. This page lists what is worth protecting, who might go after it, where the trust boundaries are, what stops each threat, and what is left over and accepted on purpose.
 
 It is a lab with a $30 budget and one operator, and the threat model is sized to that. Nation-state targeting of a hobby cloud account is out of scope; the internet's background noise, credential theft and supply-chain mistakes are very much in scope.
@@ -109,3 +115,20 @@ Accepting a risk is a decision, so each one is written down where a reviewer wil
 - **Anyone else getting write access** to the repository makes T3 real for `main` itself, and required reviews become mandatory first. The push policy already keeps pull requests out of Spacelift once attached.
 
 Next: [Lessons learned](Lessons-Learned), step 20 of the core path on the [Reading order](Reading-Order) page. To build a threat model yourself, the security track starts at the [Threat model exercise](Threat-Model-Exercise).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Core path: read in this order](Contents#core-path-read-in-this-order) > Threat model
+
+Previous: [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / Next: [Lessons learned](Lessons-Learned)
+
+In this track: [Core path: read in this order](Contents#core-path-read-in-this-order), 21 pages
+
+- [Start here if you are new](Start-Here-If-You-Are-New) / [What is the cloud](What-Is-the-Cloud) / [Networking basics](Networking-Basics-for-This-Project) / [Identity, secrets, zero trust](Identity-Secrets-and-Zero-Trust-Basics) / [Infrastructure as code](What-Is-Infrastructure-as-Code) / [Git and pull requests](Git-GitHub-and-Pull-Requests) / [Containers and Docker (optional)](Containers-and-Docker-Basics) / [How money works](How-Money-Works-in-the-Cloud) / [Enterprise habits](Enterprise-Engineering-Habits) / [Architecture overview](Architecture-Overview) / [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN) / [Twingate](Twingate) / [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls) / [Droplet hardening](Droplet-Hardening) / [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules) / [Spacelift](Spacelift) / [Doppler and secrets](Doppler-and-Secrets) / [CI, tests and the cost gate](CI-Tests-and-Cost-Gate) / **Threat model** / [Lessons learned](Lessons-Learned) / [Roadmap](Roadmap)
+
+Related pages:
+
+- [Doppler and secrets](Doppler-and-Secrets)
+- [Roadmap](Roadmap)
+- [Spacelift](Spacelift)
+- [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules)
+<!-- END GENERATED PAGE NAV bottom -->

@@ -6,6 +6,12 @@
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Build it: zero accounts to stage 1
+
+Previous: [Labs: break it on purpose](Labs-Break-It-on-Purpose) / Next: [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets)
+<!-- END GENERATED PAGE NAV top -->
+
 The stage guides ([stage 0](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md), [stage 1](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/01-access.md)) and the [secrets runbook](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md) are the author's operating records. They are accurate for the author's setup and they contain items that are specific to it. This page tells you which, and in what order to use them.
 
 **Cost, so you can decide before you start.** Stage 0 creates a project, a private network and a firewall, none of which cost money on DigitalOcean at the time of writing. Stage 1 adds two small droplets: about $12 a month at the prices the repository recorded on 2026-10-10, and it is the only part that bills. Free tiers for the other services change, so check each vendor's pricing page on the day instead of trusting this one. The track is built so you can stop after any step with a working, understood environment.
@@ -184,3 +190,23 @@ The stage guides and [Lessons learned](Lessons-Learned) are written as symptom, 
 You built, by hand and understanding each step, a small environment where no machine has an open port, secrets live in one place, every change is reviewed, and a human confirms every apply. Next: the [Settings reference](Settings-Reference) lists every value you can change in your own copy. Then re-read the [Threat model](Threat-Model) with the labs fresh in your mind, try the security track, and decide what you would change before this held anything real. [What an enterprise does differently](Small-Example-Enterprise-Landscape) starts the detection track.
 
 Back to the [Reading order](Reading-Order).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Build it: zero accounts to stage 1
+
+Previous: [Labs: break it on purpose](Labs-Break-It-on-Purpose) / Next: [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets)
+
+In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 31 pages
+
+- Stage guides and design: [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / **Build it: zero accounts to stage 1** / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / [Teardown checklist](Teardown-Checklist) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / [Why I picked these tools](Why-I-Picked-These-Tools) / [From commit to pipeline](From-Commit-to-Pipeline) / [Trace one change end to end](Trace-One-Change-End-to-End)
+- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
+- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
+- Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
+
+Related pages:
+
+- [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline)
+- [Teardown checklist](Teardown-Checklist)
+- [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
+- [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
+<!-- END GENERATED PAGE NAV bottom -->

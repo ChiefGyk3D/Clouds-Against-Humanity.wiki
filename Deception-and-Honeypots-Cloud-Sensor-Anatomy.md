@@ -1,5 +1,11 @@
 # Anatomy of a cloud honeypot: what you are agreeing to
 
+<!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+[Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Anatomy of a cloud honeypot
+
+Previous: [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / Next: [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend)
+<!-- END GENERATED PAGE NAV top -->
+
 Lesson 7 of the [deception and honeypots track](Deception-and-Honeypots-Start-Here), and the first lesson of **track 2**, a small honeypot that strangers on the internet can reach, run in **your own** cloud account. A foundations side page to [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) and [DigitalOcean network and firewalls](DigitalOcean-Network-and-Firewalls). This page is reading plus a paper exercise: it builds nothing. Next: [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend), lesson 8.
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
@@ -169,3 +175,22 @@ Retrieved 2026-10-22 unless stated.
 Not verified, plainly: any law; your provider's terms other than DigitalOcean's; whether a payment method with a limit is accepted by DigitalOcean; whether DigitalOcean will give consent; the AWS pages (the design read them on 2026-10-21; this page did not).
 
 Next: [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend), lesson 8, if you have your plan, your consent and your end date. Or back to the [track hub](Deception-and-Honeypots-Start-Here).
+
+<!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
+Where you are: [Home](Home) > [Track 2: Defend and detect](Contents#track-2-defend-and-detect) > Anatomy of a cloud honeypot
+
+Previous: [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / Next: [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend)
+
+In this track: [Track 2: Defend and detect](Contents#track-2-defend-and-detect), 33 pages
+
+- Network and host defense: [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) / [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) / [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) / [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) / [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) / [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) / [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) / [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) / [DMZ hardening checklist](DMZ-Hardening-Checklist)
+- Deception and honeypots: [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) / [What deception is](Deception-and-Honeypots-What-Deception-Is) / [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) / [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) / [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host) / [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) / [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) / [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) / **Anatomy of a cloud honeypot** / [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) / [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- Detection and monitoring: [A small example: the enterprise landscape](Small-Example-Enterprise-Landscape) / [Logs, SIEM and detection basics](Logs-SIEM-and-Detection-Basics) / [Detection, Wazuh and the landscape](Detection-and-Monitoring-Wazuh-and-the-Landscape) / [Wazuh SIEM and data pipelines](Wazuh-SIEM-and-Data-Pipelines) / [Cloud telemetry: what and why](Cloud-Telemetry-What-and-Why) / [Multiple sites and identity](Multiple-Sites-and-Identity) / [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) / [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) / [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) / [Grafana dashboards](Grafana-Dashboards) / [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) / [Build your own mini SOC](Build-Your-Own-Mini-SOC) / [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook)
+
+Related pages:
+
+- [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet)
+- [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
+- [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM)
+- [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host)
+<!-- END GENERATED PAGE NAV bottom -->
