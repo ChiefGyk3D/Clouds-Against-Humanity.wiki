@@ -35,7 +35,7 @@ Side page to [Droplet hardening](Droplet-Hardening), and lesson 2 of a four-less
 
 > **Prerequisites.** A terminal ([Git from zero](Git-From-Zero#what-a-terminal-is) shows how to open one), `php` (version 8.2 or newer) and `curl` for Exercises 1 and 2, `python3` for Exercises 3 and 5, and Docker or Podman with the Compose plugin only for the two optional container exercises ([Containers and Docker basics](Containers-and-Docker-Basics) explains them). It helps to have read [How a web request works](How-a-Web-Request-Works) and [Threats in plain words](Threats-in-Plain-Words), because this page uses the words request, header, vulnerability, exploit, patch and CVE without stopping to define them again. About 3 hours for the reading and the free exercises (est.).
 
-> **The four-lesson web-hosting track.** This is lesson 2. The others are written at the same time as this one, so their links may not resolve until they are merged, and for that reason none of them is in the closing line of the introduction above. Lesson 1: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero). Lesson 3: [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website). Lesson 4: [WordPress at scale: CDN, WAF and CI](WordPress-at-Scale-CDN-WAF-and-CI). You can read this page without them.
+> **The four-lesson web-hosting track.** This is lesson 2. None of the others is in the closing line of the introduction above. Lesson 1: [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero). Lesson 3: [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website). Lesson 4: [WordPress at scale: CDN, WAF and CI](WordPress-at-Scale-CDN-WAF-and-CI). You can read this page without them.
 
 ## What you will be able to do
 
