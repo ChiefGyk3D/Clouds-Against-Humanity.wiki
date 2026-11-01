@@ -52,18 +52,18 @@ file does not match the manifest. -->
 - [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics)
 - [Full list (5)](Contents#foundations-networking)
 </details>
-<details><summary><b>Foundations: identity and secrets</b> (9)</summary>
+<details><summary><b>Foundations: identity and secrets</b> (10)</summary>
 
 - [APIs and tokens from zero](APIs-and-Tokens-From-Zero)
 - [Hashing, encryption and keys](Hashing-Encryption-and-Keys)
 - [Secrets from day one](Secrets-From-Day-One)
-<details><summary>Identity, risk and privacy (6)</summary>
+<details><summary>Identity, risk and privacy (7)</summary>
 
 - [Cryptography fundamentals](Cryptography-Fundamentals-Symmetric-Asymmetric-Hashing-Certificates-and-Keys) (draft) · [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC) · [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) · [Privacy law around the world](Privacy-Law-Around-the-World-GDPR-PIPEDA-POPIA-and-PIPL-Compared-With-the-United-States) (draft)
-- [Privacy versus security](Privacy-vs-Security-Blinds-and-Locks-Physical-Security-and-Monero) (draft) · [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability) (draft)
+- [Privacy versus security](Privacy-vs-Security-Blinds-and-Locks-Physical-Security-and-Monero) (draft) · [The CIA triad](The-CIA-Triad-Confidentiality-Integrity-Availability) (draft) · [US privacy law and the patchwork](US-Privacy-Law-No-General-Right-the-Patchwork-Data-Brokers-Social-Security-Numbers-and-License-Plate-Readers) (draft)
 </details>
 
-- [Full list (9)](Contents#foundations-identity-and-secrets)
+- [Full list (10)](Contents#foundations-identity-and-secrets)
 </details>
 <details><summary><b>Foundations: infrastructure as code</b> (7)</summary>
 
