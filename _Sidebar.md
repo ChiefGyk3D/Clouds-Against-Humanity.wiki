@@ -29,19 +29,19 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap)
 - [Full list (21)](Contents#core-path-read-in-this-order)
 </details>
-<details><summary><b>Foundations: OS and Linux</b> (12)</summary>
+<details><summary><b>Foundations: OS and Linux</b> (13)</summary>
 
 - [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) (est. steps)
 - [The terminal and your first script](Terminal-and-Your-First-Script)
 - [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) (draft)
-<details><summary>Recovery, patching, virtual machines and Windows (9)</summary>
+<details><summary>Recovery, patching, virtual machines and Windows (10)</summary>
 
 - [Backups deep dive](Backups-Deep-Dive-3-2-1-1-0-Immutability-and-Restore-Testing) (draft) · [Backups, recovery and patching](Backups-Recovery-and-Patching) · [Business continuity and disaster recovery](Business-Continuity-and-Disaster-Recovery-BCP-and-DR) (draft) · [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline)
-- [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) · [Radio and off-grid communication](Radio-Off-Grid-Communication-LoRa-Meshtastic-Reticulum-Ham-and-SIGINT) (draft) · [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS)
-- [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) · [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) · [Radio and off-grid communication](Radio-Off-Grid-Communication-LoRa-Meshtastic-Reticulum-Ham-and-SIGINT) (draft) · [RAID: continuity, not a backup](RAID-Levels-Parity-Rebuilds-and-Why-RAID-Is-Continuity-Not-a-Backup) (draft)
+- [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) · [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) · [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
 </details>
 
-- [Full list (12)](Contents#foundations-os-and-linux)
+- [Full list (13)](Contents#foundations-os-and-linux)
 </details>
 <details><summary><b>Foundations: networking</b> (5)</summary>
 
