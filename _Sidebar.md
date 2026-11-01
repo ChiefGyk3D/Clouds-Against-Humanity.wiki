@@ -138,15 +138,16 @@ file does not match the manifest. -->
 
 - [Full list (13)](Contents#detection-and-monitoring)
 </details>
-<details><summary><b>Foundations: enterprise practice</b> (6)</summary>
+<details><summary><b>Foundations: enterprise practice</b> (7)</summary>
 
 - [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud)
 - [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences)
 - [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation)
 - [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners)
 - [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale)
+- [GRC in plain terms](GRC-Governance-Risk-and-Compliance-in-Plain-Terms-Laws-Frameworks-and-Attestations) (draft)
 - [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
-- [Full list (6)](Contents#foundations-enterprise-practice)
+- [Full list (7)](Contents#foundations-enterprise-practice)
 </details>
 <details><summary><b>Foundations: data governance</b> (1)</summary>
 
