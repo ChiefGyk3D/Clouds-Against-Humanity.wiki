@@ -29,7 +29,7 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap)
 - [Full list (21)](Contents#core-path-read-in-this-order)
 </details>
-<details><summary><b>Track 1: Foundations</b> (30)</summary>
+<details><summary><b>Track 1: Foundations</b> (31)</summary>
 
 <details><summary>OS and Linux, git and the terminal (11)</summary>
 
@@ -52,13 +52,13 @@ file does not match the manifest. -->
 - [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) · [OpenTofu from zero](OpenTofu-From-Zero) · [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) · [Spacelift from zero](Spacelift-From-Zero) · [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service)
 - [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production) (unbuilt)
 </details>
-<details><summary>Web hosting (4)</summary>
+<details><summary>Web hosting (5)</summary>
 
 - [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero) · [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites) · [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon) (draft)
-- [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI)
+- [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI) · [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps) (draft)
 </details>
 
-- [Full list (30)](Contents#track-1-foundations)
+- [Full list (31)](Contents#track-1-foundations)
 </details>
 <details><summary><b>Security tools and threat modeling</b> (6)</summary>
 
