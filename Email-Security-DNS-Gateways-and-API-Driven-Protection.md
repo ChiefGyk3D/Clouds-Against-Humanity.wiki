@@ -819,9 +819,10 @@ Next: [Reading order](Reading-Order).
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 Where you are: [Home](Home) > [Security tools and threat modeling](Contents#security-tools-and-threat-modeling) > Email security
 
-In this group: [Security tools and threat modeling](Contents#security-tools-and-threat-modeling), 6 pages
+In this group: [Security tools and threat modeling](Contents#security-tools-and-threat-modeling), 7 pages
 
-- [Threats in plain words](Threats-in-Plain-Words) / [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit) / **Email security** / [Threat model exercise](Threat-Model-Exercise) / [Threat Dragon exercise](Threat-Dragon-Exercise) / [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+- Also here: [Threats in plain words](Threats-in-Plain-Words) / [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit) / **Email security** / [Threat model exercise](Threat-Model-Exercise) / [Threat Dragon exercise](Threat-Dragon-Exercise) / [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
+- Digital forensics: [Disk forensics with Autopsy and The Sleuth Kit](Disk-Forensics-with-Autopsy-and-The-Sleuth-Kit)
 
 Related pages:
 

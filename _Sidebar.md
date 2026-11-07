@@ -62,7 +62,7 @@ file does not match the manifest. -->
 
 - [Full list (37)](Contents#track-1-foundations)
 </details>
-<details><summary><b>Security tools and threat modeling</b> (6)</summary>
+<details><summary><b>Security tools and threat modeling</b> (7)</summary>
 
 - [Threats in plain words](Threats-in-Plain-Words)
 - [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit)
@@ -70,7 +70,12 @@ file does not match the manifest. -->
 - [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection)
 - [Threat model exercise](Threat-Model-Exercise)
 - [Threat Dragon exercise](Threat-Dragon-Exercise)
-- [Full list (6)](Contents#security-tools-and-threat-modeling)
+<details><summary>Digital forensics (1)</summary>
+
+- [Disk forensics with Autopsy and The Sleuth Kit](Disk-Forensics-with-Autopsy-and-The-Sleuth-Kit) (draft)
+</details>
+
+- [Full list (7)](Contents#security-tools-and-threat-modeling)
 </details>
 <details><summary><b>Track 2: Defend and detect</b> (36)</summary>
 
