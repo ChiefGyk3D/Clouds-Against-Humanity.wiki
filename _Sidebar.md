@@ -71,7 +71,7 @@ file does not match the manifest. -->
 - [Threat Dragon exercise](Threat-Dragon-Exercise)
 - [Full list (6)](Contents#security-tools-and-threat-modeling)
 </details>
-<details><summary><b>Track 2: Defend and detect</b> (34)</summary>
+<details><summary><b>Track 2: Defend and detect</b> (35)</summary>
 
 <details><summary>Network and host defense (9)</summary>
 
@@ -92,8 +92,12 @@ file does not match the manifest. -->
 - [Telemetry crosses the trust boundary](Telemetry-Crosses-the-Trust-Boundary) (draft) · [Reading a dashboard as an operator](Reading-a-Dashboard-as-an-Operator) (draft) · [Grafana basics from a blank page](Grafana-Basics-From-a-Blank-Page) (est. steps) · [Grafana dashboards](Grafana-Dashboards)
 - [Lab: synthetic multi-site monitoring stack](Lab-Demo-Monitoring-Stack) · [Build your own mini SOC](Build-Your-Own-Mini-SOC) (draft) · [Stage 2 home-side runbook](Stage-2-Home-Side-Runbook) (unbuilt)
 </details>
+<details><summary>Device and credential security (1)</summary>
 
-- [Full list (34)](Contents#track-2-defend-and-detect)
+- [Open firmware and trustworthy hardware](Open-Firmware-and-Trustworthy-Hardware-coreboot-Heads-Nitrokey-and-Vendors-That-Ship-the-Intel-ME-Disabled) (draft)
+</details>
+
+- [Full list (35)](Contents#track-2-defend-and-detect)
 </details>
 <details><summary><b>Track 3: Privacy, anonymity and cryptocurrency</b> (19)</summary>
 
