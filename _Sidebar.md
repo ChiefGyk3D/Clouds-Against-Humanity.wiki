@@ -29,7 +29,7 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap)
 - [Full list (21)](Contents#core-path-read-in-this-order)
 </details>
-<details><summary><b>Track 1: Foundations</b> (36)</summary>
+<details><summary><b>Track 1: Foundations</b> (37)</summary>
 
 <details><summary>OS and Linux, git and the terminal (12)</summary>
 
@@ -43,9 +43,10 @@ file does not match the manifest. -->
 - [How a web request works](How-a-Web-Request-Works) · [DNS, Cloudflare and hosting your own website](DNS-Cloudflare-and-Hosting-Your-Own-Website) · [Subnets, NAT and firewalls by hand](Subnets-NAT-and-Firewalls-By-Hand) · [Behind a CDN: real client IPs and OSI basics](Behind-a-CDN-Real-Client-IPs-and-OSI-Basics)
 - [IPv6 adoption and handling it safely](IPv6-Adoption-and-Handling-It-Safely)
 </details>
-<details><summary>Identity and secrets (6)</summary>
+<details><summary>Identity and secrets (7)</summary>
 
-- [APIs and tokens from zero](APIs-and-Tokens-From-Zero) · [Hashing, encryption and keys](Hashing-Encryption-and-Keys) · [Secrets from day one](Secrets-From-Day-One) · [Password managers and passkeys](Password-Managers-and-Passkeys-What-Each-Protects-and-Where-They-Fail) (draft) · [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
+- [APIs and tokens from zero](APIs-and-Tokens-From-Zero) · [Hashing, encryption and keys](Hashing-Encryption-and-Keys) · [Secrets from day one](Secrets-From-Day-One) · [Password managers and passkeys](Password-Managers-and-Passkeys-What-Each-Protects-and-Where-They-Fail) (draft)
+- [Disk and file encryption: VeraCrypt, TrueCrypt, BitLocker, FileVault, LUKS](Disk-and-File-Encryption-VeraCrypt-TrueCrypt-History-BitLocker-FileVault-and-LUKS) (draft) · [Enterprise identity: SSO, SAML and OIDC](Enterprise-Identity-SSO-SAML-OIDC)
 - [Hardware security keys: YubiKey, Nitrokey, PIV](Hardware-Security-Keys-YubiKey-Nitrokey-Smart-Cards-and-PIV) (draft)
 </details>
 <details><summary>Infrastructure as code (8)</summary>
@@ -59,7 +60,7 @@ file does not match the manifest. -->
 - [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI) · [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps) (draft)
 </details>
 
-- [Full list (36)](Contents#track-1-foundations)
+- [Full list (37)](Contents#track-1-foundations)
 </details>
 <details><summary><b>Security tools and threat modeling</b> (6)</summary>
 
