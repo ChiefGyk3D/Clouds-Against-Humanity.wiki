@@ -464,10 +464,10 @@ Next: [Threat model](Threat-Model), step 19 of the core path on the [Reading ord
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 Where you are: [Home](Home) > [Security tools and threat modeling](Contents#security-tools-and-threat-modeling) > Threats in plain words
 
-In this group: [Security tools and threat modeling](Contents#security-tools-and-threat-modeling), 7 pages
+In this group: [Security tools and threat modeling](Contents#security-tools-and-threat-modeling), 8 pages
 
 - Also here: **Threats in plain words** / [Security tools: Nmap, OpenVAS, Burp, Metasploit](Security-Tools-Basics-Nmap-OpenVAS-Burp-Metasploit) / [Email security](Email-Security-DNS-Gateways-and-API-Driven-Protection) / [Threat model exercise](Threat-Model-Exercise) / [Threat Dragon exercise](Threat-Dragon-Exercise) / [Threat frameworks: STRIDE, ATT&CK, ATLAS](Threat-Frameworks-STRIDE-ATTACK-ATLAS)
-- Digital forensics: [Disk forensics with Autopsy and The Sleuth Kit](Disk-Forensics-with-Autopsy-and-The-Sleuth-Kit)
+- Digital forensics: [Memory forensics with Volatility 3](Memory-Forensics-Acquiring-RAM-and-Analyzing-It-with-Volatility-3) / [Disk forensics with Autopsy and The Sleuth Kit](Disk-Forensics-with-Autopsy-and-The-Sleuth-Kit)
 
 Related pages:
 
