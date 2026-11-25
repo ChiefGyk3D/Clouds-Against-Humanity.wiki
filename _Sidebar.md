@@ -29,14 +29,15 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap)
 - [Full list (21)](Contents#core-path-read-in-this-order)
 </details>
-<details><summary><b>Track 1: Foundations</b> (37)</summary>
+<details><summary><b>Track 1: Foundations</b> (38)</summary>
 
-<details><summary>OS and Linux, git and the terminal (12)</summary>
+<details><summary>OS and Linux, git and the terminal (13)</summary>
 
 - [Git from zero](Git-From-Zero) · [The terminal and your first script](Terminal-and-Your-First-Script) · [Linux for enterprise beginners](Linux-for-Enterprise-Beginners) (est. steps) · [First hour on a new system](First-Hour-on-a-New-System-Updates-and-Baseline)
 - [Patch management and automatic security updates](Patch-Management-and-Automatic-Security-Updates) · [Red and blue, and choosing your lab OS](Red-and-Blue-Yin-and-Yang-and-Your-Lab-OS) · [Virtual machines and hypervisors: desktop to datacenter](Virtual-Machines-Hypervisors-Desktop-and-Datacenter-Options) (draft)
 - [Device firmware security: Intel ME, AMD PSP, MINIX and kernel design](Device-Firmware-Security-Intel-ME-AMD-PSP-MINIX-and-Kernel-Design) (draft) · [Virtual machines, containers and cloud service models](Virtual-Machines-Containers-and-Cloud-Service-Models) · [Kubernetes for beginners](Kubernetes-for-Beginners-What-It-Adds-Over-Docker-and-Compose) (draft)
-- [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise) · [Cron, systemd timers and init scripts versus systemd](Cron-Systemd-Timers-and-Init-Scripts-vs-Systemd) (draft)
+- [Choosing a container engine: Docker, Podman, Kubernetes, Portainer and Cockpit](Choosing-a-Container-Engine-Docker-Podman-Kubernetes-Portainer-Cockpit) (draft) · [Windows, Active Directory and macOS](Windows-Active-Directory-and-macOS-in-the-Enterprise)
+- [Cron, systemd timers and init scripts versus systemd](Cron-Systemd-Timers-and-Init-Scripts-vs-Systemd) (draft)
 </details>
 <details><summary>Networking (5)</summary>
 
@@ -60,7 +61,7 @@ file does not match the manifest. -->
 - [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI) · [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps) (draft)
 </details>
 
-- [Full list (37)](Contents#track-1-foundations)
+- [Full list (38)](Contents#track-1-foundations)
 </details>
 <details><summary><b>Security tools and threat modeling</b> (8)</summary>
 
