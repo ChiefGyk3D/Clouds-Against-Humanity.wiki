@@ -175,7 +175,7 @@ file does not match the manifest. -->
 
 - [Full list (16)](Contents#how-this-project-runs)
 </details>
-<details><summary><b>Reference</b> (8)</summary>
+<details><summary><b>Reference</b> (18)</summary>
 
 - [Glossary](Glossary)
 - [Settings reference](Settings-Reference)
@@ -185,5 +185,5 @@ file does not match the manifest. -->
 - [Secrets runbook](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md)
 - [Stage 0 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/00-foundation.md)
 - [Stage 1 guide](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/stages/01-access.md)
-- [Full list (8)](Contents#reference)
+- [Full list (18)](Contents#reference)
 </details>

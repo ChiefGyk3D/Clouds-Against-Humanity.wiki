@@ -6,7 +6,7 @@ page does not match the manifest. -->
 
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
-Every page of this wiki appears here once (176 pages), grouped by theme, with a line on what it is for and who it is for. If you do not know where to begin, take the numbered core path; [Reading order](Reading-Order) has the same pages with time estimates and checkpoints, and [Start here if you are new](Start-Here-If-You-Are-New) is the gentlest first page.
+Every page of this wiki appears here once (186 pages), grouped by theme, with a line on what it is for and who it is for. If you do not know where to begin, take the numbered core path; [Reading order](Reading-Order) has the same pages with time estimates and checkpoints, and [Start here if you are new](Start-Here-If-You-Are-New) is the gentlest first page.
 
 Some pages carry a status marker, copied from the page's own banner:
 
@@ -27,7 +27,7 @@ A page with no marker has no such banner. It may still say what was and was not 
 - [Track 4: GRC and law](#track-4-grc-and-law) (9)
 - [Track 5: Other clouds and enterprise practice](#track-5-other-clouds-and-enterprise-practice) (16)
 - [How this project runs](#how-this-project-runs) (16)
-- [Reference](#reference) (8)
+- [Reference](#reference) (18)
 
 ## Start here
 
@@ -266,11 +266,21 @@ A page with no marker has no such banner. It may still say what was and was not 
 
 ## Reference
 
-4 pages: 4 verified
+14 pages: 14 verified
 
 | Page | What it is for and who it is for | Audience | Status |
 | --- | --- | --- | --- |
 | [Glossary](Glossary) | Every term the wiki uses in plain language with a pointer to the page that explains it, for all readers. | everyone |  |
+| [Glossary: A-B](Glossary-A-B) | The glossary terms that start with A-B, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: C](Glossary-C) | The glossary terms that start with C, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: D-E](Glossary-D-E) | The glossary terms that start with D-E, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: F-H](Glossary-F-H) | The glossary terms that start with F-H, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: I-L](Glossary-I-L) | The glossary terms that start with I-L, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: M-O](Glossary-M-O) | The glossary terms that start with M-O, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: P-Q](Glossary-P-Q) | The glossary terms that start with P-Q, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: R](Glossary-R) | The glossary terms that start with R, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: S](Glossary-S) | The glossary terms that start with S, each in plain language with a pointer to the page that explains it. | everyone |  |
+| [Glossary: T-Z](Glossary-T-Z) | The glossary terms that start with T-Z, each in plain language with a pointer to the page that explains it. | everyone |  |
 | [Settings reference](Settings-Reference) | Every tunable setting, where it lives and what values it accepts; generated from docs/settings.json. | builder |  |
 | [Terraform reference](Terraform-Reference) | Every variable, resource, data source, module call and output, file by file with the reason it exists, for engineers. | engineer |  |
 | [Troubleshooting index](Troubleshooting-Index) | A lookup table from a symptom or error message to the page that has the fix, for anyone stuck. | everyone |  |
