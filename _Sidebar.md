@@ -80,17 +80,12 @@ file does not match the manifest. -->
 </details>
 <details><summary><b>Track 2: Defend and detect</b> (38)</summary>
 
+- [Deception and honeypots](Deception-and-Honeypots-Start-Here)
 <details><summary>Network and host defense (9)</summary>
 
 - [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) · [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) · [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) · [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
 - [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) · [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) (draft) · [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) (draft)
 - [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) (draft) · [DMZ hardening checklist](DMZ-Hardening-Checklist) (draft)
-</details>
-<details><summary>Deception and honeypots (11)</summary>
-
-- [Deception and honeypots: start here](Deception-and-Honeypots-Start-Here) · [What deception is](Deception-and-Honeypots-What-Deception-Is) (est. steps) · [Deception safety and law](Deception-and-Honeypots-Safety-and-Law) (est. steps) · [Plant a canary token](Deception-and-Honeypots-Plant-a-Canary) · [Honeyfiles on a host you own](Deception-and-Honeypots-Honeyfiles-on-Your-Host)
-- [Deception alerts in the SIEM](Deception-and-Honeypots-Alerts-in-the-SIEM) · [Design a honeynet](Deception-and-Honeypots-Design-a-Honeynet) · [T-Pot at home](Deception-and-Honeypots-T-Pot-at-Home) (est. steps) · [Anatomy of a cloud honeypot](Deception-and-Honeypots-Cloud-Sensor-Anatomy) (est. steps) · [Cloud Cowrie for a weekend](Deception-and-Honeypots-Cloud-Cowrie-Weekend) (est. steps)
-- [Read what arrived: Cowrie logs](Deception-and-Honeypots-Read-the-Sensor-Logs)
 </details>
 <details><summary>Detection and monitoring (14)</summary>
 
@@ -149,14 +144,8 @@ file does not match the manifest. -->
 
 - [Full list (9)](Contents#track-4-grc-and-law)
 </details>
-<details><summary><b>Track 5: Build and operate</b> (32)</summary>
+<details><summary><b>Track 5: Other clouds and enterprise practice</b> (16)</summary>
 
-<details><summary>Stage guides and design (12)</summary>
-
-- [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) · [Labs: break it on purpose](Labs-Break-It-on-Purpose) · [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) · [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) · [Teardown checklist](Teardown-Checklist)
-- [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example) (draft) · [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) · [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
-- [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) (draft) · [Why I picked these tools](Why-I-Picked-These-Tools) · [From commit to pipeline](From-Commit-to-Pipeline) · [Trace one change end to end](Trace-One-Change-End-to-End)
-</details>
 <details><summary>Other clouds (10)</summary>
 
 - [Why the clouds differ](Why-the-Clouds-Differ) (draft) · [AWS: account preparation](Provider-AWS-Account-Preparation) (draft) · [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) (draft) · [AWS: where the money goes](Provider-AWS-Cost-Lesson) (draft)
@@ -168,12 +157,23 @@ file does not match the manifest. -->
 - [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) · [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) · [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners)
 - [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) · [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) · [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
 </details>
+
+- [Full list (16)](Contents#track-5-other-clouds-and-enterprise-practice)
+</details>
+<details><summary><b>How this project runs</b> (16)</summary>
+
+<details><summary>Stage guides and design (12)</summary>
+
+- [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) · [Labs: break it on purpose](Labs-Break-It-on-Purpose) · [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) · [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) · [Teardown checklist](Teardown-Checklist)
+- [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example) (draft) · [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) · [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
+- [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) (draft) · [Why I picked these tools](Why-I-Picked-These-Tools) · [From commit to pipeline](From-Commit-to-Pipeline) · [Trace one change end to end](Trace-One-Change-End-to-End)
+</details>
 <details><summary>Project process (4)</summary>
 
 - [How this project is planned](How-This-Project-Is-Planned) · [Project status](Project-Status) · [Repository growth](Repository-Growth) · [Screenshots policy](Screenshots-Policy)
 </details>
 
-- [Full list (32)](Contents#track-5-build-and-operate)
+- [Full list (16)](Contents#how-this-project-runs)
 </details>
 <details><summary><b>Reference</b> (8)</summary>
 

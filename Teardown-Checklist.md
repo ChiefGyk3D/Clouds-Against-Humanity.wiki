@@ -5,9 +5,7 @@
 > **Status.** The DigitalOcean order and the leftovers in sections 1 and 2 come from stages 0 and 1, which were built, applied and torn down by the author. Stage 2 (`cah-20-telemetry`) is built but never applied, so its line in the order is from the stage guide, not from a real destroy. The AWS, Azure and GCP notes are pointers to those pages' unverified drafts. The read-only commands in section 3 were not run against a live account for this page: check each against your own tool's `--help` before relying on it.
 
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
-[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Teardown checklist
-
-Previous: [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / Next: [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example)
+[Home](Home) > [How this project runs](Contents#how-this-project-runs) > Teardown checklist
 <!-- END GENERATED PAGE NAV top -->
 
 Teardown is the step people skip, and it is the one that stops the bill. This page expands step 11 of the build page into a checklist you can tick through. It adds nothing that changes how the stacks work; it puts the order, the leftovers, the proof and the clean-up of credentials in one place.
@@ -141,21 +139,17 @@ Tick every line. If you cannot tick one, the cost may not have stopped.
 Back to [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) or the [Reading order](Reading-Order).
 
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
-Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Teardown checklist
+Where you are: [Home](Home) > [How this project runs](Contents#how-this-project-runs) > Teardown checklist
 
-Previous: [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / Next: [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example)
-
-In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 32 pages
+In this group: [How this project runs](Contents#how-this-project-runs), 16 pages
 
 - Stage guides and design: [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / **Teardown checklist** / [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / [Why I picked these tools](Why-I-Picked-These-Tools) / [From commit to pipeline](From-Commit-to-Pipeline) / [Trace one change end to end](Trace-One-Change-End-to-End)
-- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
-- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
 - Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
 
 Related pages:
 
+- [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets)
+- [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example)
 - [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1)
 - [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
-- [Labs: break it on purpose](Labs-Break-It-on-Purpose)
-- [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
 <!-- END GENERATED PAGE NAV bottom -->

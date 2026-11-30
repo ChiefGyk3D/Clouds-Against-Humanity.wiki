@@ -5,9 +5,7 @@
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
-[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Why I picked these tools
-
-Previous: [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / Next: [From commit to pipeline](From-Commit-to-Pipeline)
+[Home](Home) > [How this project runs](Contents#how-this-project-runs) > Why I picked these tools
 <!-- END GENERATED PAGE NAV top -->
 
 I could have built all of this on open source, and I know that, because Infisical for secrets, Keycloak or Authentik for identity, and NetBird, Headscale or OpenZiti for zero trust all exist and are good. Tailscale's core client is open source too, but its coordination server is not, and Headscale is the community's self-hosted answer to that. So the question you should be asking is why Spacelift, DigitalOcean, Doppler and Twingate, and the answer is that I wanted this to look as close as I could get it to the enterprise environments I have actually worked in.
@@ -62,21 +60,17 @@ None of this is the only way to do it, and a team with different needs, a differ
 Next: [OpenTofu, stacks and modules](OpenTofu-Stacks-and-Modules), step 3 of the Understand the design path on the [Reading order](Reading-Order) page.
 
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
-Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Why I picked these tools
+Where you are: [Home](Home) > [How this project runs](Contents#how-this-project-runs) > Why I picked these tools
 
-Previous: [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / Next: [From commit to pipeline](From-Commit-to-Pipeline)
-
-In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 32 pages
+In this group: [How this project runs](Contents#how-this-project-runs), 16 pages
 
 - Stage guides and design: [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / [Teardown checklist](Teardown-Checklist) / [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / **Why I picked these tools** / [From commit to pipeline](From-Commit-to-Pipeline) / [Trace one change end to end](Trace-One-Change-End-to-End)
-- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
-- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
 - Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
 
 Related pages:
 
+- [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet)
+- [From commit to pipeline](From-Commit-to-Pipeline)
 - [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
 - [Trace one change end to end](Trace-One-Change-End-to-End)
-- [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
-- [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example)
 <!-- END GENERATED PAGE NAV bottom -->

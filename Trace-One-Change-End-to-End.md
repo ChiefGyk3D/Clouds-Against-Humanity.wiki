@@ -5,9 +5,7 @@
 > Unfamiliar word or acronym? The [Glossary](Glossary) defines it.
 
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
-[Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Trace one change end to end
-
-Previous: [From commit to pipeline](From-Commit-to-Pipeline) / Next: [Why the clouds differ](Why-the-Clouds-Differ)
+[Home](Home) > [How this project runs](Contents#how-this-project-runs) > Trace one change end to end
 <!-- END GENERATED PAGE NAV top -->
 
 The capstone page shows the pipeline as seven boxes. Boxes are easy to agree with and hard to believe. This page follows **one real, small change** through every box, using the pull request's actual files, and then asks what would have stopped three worse versions of it.
@@ -154,21 +152,17 @@ Someone edits a hardening setting in `modules/twingate-bootstrap/cloud-init.yaml
 Next: the [Terraform reference](Terraform-Reference) if you want the code behind the stacks in this trace, or the [Threat model exercise](Threat-Model-Exercise), whose what-if scenarios reuse this trace. Back to the [Reading order](Reading-Order).
 
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
-Where you are: [Home](Home) > [Track 5: Build and operate](Contents#track-5-build-and-operate) > Trace one change end to end
+Where you are: [Home](Home) > [How this project runs](Contents#how-this-project-runs) > Trace one change end to end
 
-Previous: [From commit to pipeline](From-Commit-to-Pipeline) / Next: [Why the clouds differ](Why-the-Clouds-Differ)
-
-In this track: [Track 5: Build and operate](Contents#track-5-build-and-operate), 32 pages
+In this group: [How this project runs](Contents#how-this-project-runs), 16 pages
 
 - Stage guides and design: [Fork, private stacks, the pipeline](Fork-Private-Stacks-and-the-Pipeline) / [Labs: break it on purpose](Labs-Break-It-on-Purpose) / [Build it: zero accounts to stage 1](Build-It-From-Zero-Accounts-to-Stage-1) / [Variables, tfvars and secrets](Variables-Tfvars-and-Secrets) / [Teardown checklist](Teardown-Checklist) / [Self-hosting: when and why, with SearXNG](Self-Hosting-When-and-Why-with-SearXNG-as-the-Worked-Example) / [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH) / [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover) / [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet) / [Why I picked these tools](Why-I-Picked-These-Tools) / [From commit to pipeline](From-Commit-to-Pipeline) / **Trace one change end to end**
-- Other clouds: [Why the clouds differ](Why-the-Clouds-Differ) / [AWS: account preparation](Provider-AWS-Account-Preparation) / [AWS: the same four pieces](Provider-AWS-The-Same-Four-Pieces) / [AWS: where the money goes](Provider-AWS-Cost-Lesson) / [Azure: account preparation](Provider-Azure-Account-Preparation) / [Azure: the same four pieces](Provider-Azure-The-Same-Four-Pieces) / [Azure: where the money goes](Provider-Azure-Cost-Lesson) / [GCP: account preparation](Provider-GCP-Account-Preparation) / [GCP: the same four pieces](Provider-GCP-The-Same-Four-Pieces) / [GCP: where the money goes](Provider-GCP-Cost-Lesson)
-- Enterprise practice: [Enterprise networks: campus, branch, data center, cloud](Enterprise-Networks-Campus-Branch-Datacenter-Cloud) / [Enterprise infrastructure differences](Enterprise-Infrastructure-Differences) / [Enterprise change management (not used here)](Enterprise-Change-Management-for-Beginners) / [Enterprise identity and secrets at scale](Enterprise-Identity-and-Secrets-at-Scale) / [Working in a company: tickets, change, on-call, documentation](Working-in-a-Company-Tickets-Change-On-Call-and-Documentation) / [Careers, roles and what to learn next](Careers-Roles-and-What-to-Learn-Next)
 - Project process: [How this project is planned](How-This-Project-Is-Planned) / [Project status](Project-Status) / [Repository growth](Repository-Growth) / [Screenshots policy](Screenshots-Policy)
 
 Related pages:
 
+- [From commit to pipeline](From-Commit-to-Pipeline)
 - [Why I picked these tools](Why-I-Picked-These-Tools)
 - [Why not private droplets (yet)](Why-Not-Private-Droplets-Yet)
 - [Zero trust at home: two connectors and failover](Zero-Trust-at-Home-Two-Connectors-and-Failover)
-- [Twingate service accounts in CAH](Twingate-Service-Accounts-in-CAH)
 <!-- END GENERATED PAGE NAV bottom -->
