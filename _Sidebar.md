@@ -29,7 +29,7 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap)
 - [Full list (21)](Contents#core-path-read-in-this-order)
 </details>
-<details><summary><b>Track 1: Foundations</b> (47)</summary>
+<details><summary><b>Track 1: Foundations</b> (51)</summary>
 
 <details><summary>OS and Linux, git and the terminal (14)</summary>
 
@@ -61,7 +61,7 @@ file does not match the manifest. -->
 - [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI) · [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps) (draft)
 </details>
 
-- [Full list (47)](Contents#track-1-foundations)
+- [Full list (51)](Contents#track-1-foundations)
 </details>
 <details><summary><b>Security tools and threat modeling</b> (8)</summary>
 
