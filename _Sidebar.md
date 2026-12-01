@@ -29,7 +29,7 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap)
 - [Full list (21)](Contents#core-path-read-in-this-order)
 </details>
-<details><summary><b>Track 1: Foundations</b> (39)</summary>
+<details><summary><b>Track 1: Foundations</b> (43)</summary>
 
 <details><summary>OS and Linux, git and the terminal (14)</summary>
 
@@ -52,7 +52,7 @@ file does not match the manifest. -->
 </details>
 <details><summary>Infrastructure as code (8)</summary>
 
-- [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) · [OpenTofu from zero](OpenTofu-From-Zero) · [OpenTofu plans, state, drift and recovery](Plans-State-Drift-and-Recovery) · [Ansible: configuration management versus provisioning](Ansible-Configuration-Management-Versus-Provisioning) (draft)
+- [Data formats: JSON, YAML, HCL](Data-Formats-JSON-YAML-HCL) · [OpenTofu from zero](OpenTofu-From-Zero) · [Plans, state, drift and recovery](Plans-State-Drift-and-Recovery) · [Ansible: configuration management versus provisioning](Ansible-Configuration-Management-Versus-Provisioning) (draft)
 - [Native IaC versus open standards](Native-IaC-vs-Open-Standards-CloudFormation-ARM-Bicep-and-OpenTofu) (draft) · [Spacelift from zero](Spacelift-From-Zero) · [Build and destroy: one stack per service](Build-and-Destroy-Stack-Per-Service) · [Environments and promotion](Environments-and-Promotion-Dev-Staging-Production) (unbuilt)
 </details>
 <details><summary>Web hosting (5)</summary>
@@ -61,7 +61,7 @@ file does not match the manifest. -->
 - [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI) · [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps) (draft)
 </details>
 
-- [Full list (39)](Contents#track-1-foundations)
+- [Full list (43)](Contents#track-1-foundations)
 </details>
 <details><summary><b>Security tools and threat modeling</b> (8)</summary>
 
