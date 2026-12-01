@@ -78,14 +78,14 @@ file does not match the manifest. -->
 
 - [Full list (8)](Contents#security-tools-and-threat-modeling)
 </details>
-<details><summary><b>Track 2: Defend and detect</b> (42)</summary>
+<details><summary><b>Track 2: Defend and detect</b> (46)</summary>
 
 - [Deception and honeypots](Deception-and-Honeypots-Start-Here)
 <details><summary>Network and host defense (9)</summary>
 
-- [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) · [IDS and IPS: Snort and Suricata](IDS-and-IPS-Snort-and-Suricata) · [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) · [Rate limiting at every layer](Rate-Limiting-at-Every-Layer)
-- [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach) · [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) (draft) · [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) (draft)
-- [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) (draft) · [DMZ hardening checklist](DMZ-Hardening-Checklist) (draft)
+- [Packet filters compared](Packet-Filters-Compared-iptables-nftables-ufw-pf) · [IDS and IPS](IDS-and-IPS-Snort-and-Suricata) · [File integrity and alerting](File-Integrity-and-Alerting-Tripwire-AIDE-Wazuh) · [Rate limiting at every layer](Rate-Limiting-at-Every-Layer) · [Plan for failure: blast radius and assuming breach](Plan-for-Failure-Blast-Radius-and-Assuming-Breach)
+- [Attack surface: list, shrink, measure](Attack-Surface-List-Shrink-Measure) (draft) · [Attack surface map: layer by layer](Attack-Surface-Map-Layer-by-Layer) (draft) · [The DMZ and hardening an internet-facing host](The-DMZ-and-Hardening-a-Host-That-Faces-the-Internet) (draft)
+- [DMZ hardening checklist](DMZ-Hardening-Checklist) (draft)
 </details>
 <details><summary>Detection and monitoring (14)</summary>
 
@@ -103,7 +103,7 @@ file does not match the manifest. -->
 - [Open firmware and trustworthy hardware](Open-Firmware-and-Trustworthy-Hardware-coreboot-Heads-Nitrokey-and-Vendors-That-Ship-the-Intel-ME-Disabled) (draft)
 </details>
 
-- [Full list (42)](Contents#track-2-defend-and-detect)
+- [Full list (46)](Contents#track-2-defend-and-detect)
 </details>
 <details><summary><b>Track 3: Privacy, anonymity and cryptocurrency</b> (20)</summary>
 
